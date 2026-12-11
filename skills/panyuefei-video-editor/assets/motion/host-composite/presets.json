@@ -1,0 +1,231 @@
+{
+  "host-metric": {
+    "id": "host-metric",
+    "version": "1.0.0",
+    "source": "speaker.mp4",
+    "start": 0,
+    "duration": 4.4,
+    "fps": 25,
+    "audio": true,
+    "beats": [
+      0.04,
+      2.87
+    ],
+    "cover": 3.58,
+    "screen": "screen.mp4",
+    "screen_start": 0,
+    "screen_speed": 0.54,
+    "context": "本期场景",
+    "scope": "统计时间",
+    "caption": "指标名称",
+    "value": "—",
+    "metric_source": "",
+    "center": 0.502,
+    "accent": "#ffe476",
+    "redact": [
+      [
+        0.04,
+        0.115,
+        0.66,
+        0.166
+      ]
+    ]
+  },
+  "behind-title": {
+    "id": "behind-title",
+    "version": "1.0.0",
+    "source": "speaker.mp4",
+    "start": 0,
+    "duration": 3.32,
+    "fps": 25,
+    "audio": true,
+    "beats": [
+      2.02
+    ],
+    "cover": 2.42,
+    "title": "FOCUS",
+    "title_y": 0.165,
+    "center": 0.493,
+    "zoom": 1.04
+  },
+  "host-list": {
+    "id": "host-list",
+    "version": "1.0.0",
+    "source": "speaker.mp4",
+    "start": 0,
+    "duration": 3.36,
+    "fps": 25,
+    "audio": true,
+    "beats": [
+      0.14,
+      0.72,
+      1.28
+    ],
+    "cover": 2.55,
+    "labels": [
+      "第一项",
+      "第二项",
+      "第三项"
+    ],
+    "accent": "#ffe377",
+    "center": 0.485
+  },
+  "gesture-words": {
+    "id": "gesture-words",
+    "version": "1.0.0",
+    "source": "speaker.mp4",
+    "start": 0,
+    "duration": 3.92,
+    "fps": 25,
+    "audio": true,
+    "beats": [
+      0.1,
+      0.77,
+      1.39
+    ],
+    "cover": 2.18,
+    "labels": [
+      "现场",
+      "动作",
+      "结果"
+    ],
+    "positions": [
+      [
+        0.159,
+        0.202,
+        6
+      ],
+      [
+        0.823,
+        0.155,
+        -5
+      ],
+      [
+        0.796,
+        0.427,
+        4
+      ]
+    ],
+    "protected": [
+      [
+        0.33,
+        0.15,
+        0.593,
+        0.51
+      ]
+    ],
+    "accent": "#ffe170",
+    "center": 0.504
+  },
+  "phone-popout": {
+    "id": "phone-popout",
+    "version": "1.0.0",
+    "source": "speaker.mp4",
+    "start": 0,
+    "duration": 5.48,
+    "fps": 25,
+    "audio": true,
+    "beats": [
+      3.58
+    ],
+    "cover": 4.66,
+    "screen": "screen.mp4",
+    "screen_start": 0,
+    "screen_speed": 0.65,
+    "roi": [
+      0.016,
+      0.258,
+      0.984,
+      0.516
+    ]
+  },
+  "ui-spotlight": {
+    "id": "ui-spotlight",
+    "version": "1.0.0",
+    "source": "speaker.mp4",
+    "start": 0,
+    "duration": 3.52,
+    "fps": 25,
+    "audio": true,
+    "beats": [
+      1.33,
+      2.22
+    ],
+    "cover": 2.83,
+    "screen": "screen.png",
+    "roi": [
+      0.022,
+      0.183,
+      0.157,
+      0.265
+    ],
+    "redact": [
+      [
+        0.022,
+        0.12,
+        0.76,
+        0.16
+      ]
+    ],
+    "viewport_y": 0.206,
+    "callout": "查看入口",
+    "purpose": "guide",
+    "accent": "#ff9d39",
+    "screen_start": 0
+  },
+  "host-causal": {
+    "id": "host-causal",
+    "version": "1.0.0",
+    "source": "speaker.mp4",
+    "start": 0,
+    "duration": 4.76,
+    "fps": 25,
+    "audio": true,
+    "beats": [
+      0.05,
+      1.08,
+      2.43,
+      3.47
+    ],
+    "cover": 3.96,
+    "labels": [
+      "第一步",
+      "产生变化",
+      "变化",
+      "带来结果"
+    ],
+    "center": 0.49,
+    "accent": "#ff9930"
+  },
+  "entry-summary": {
+    "id": "entry-summary",
+    "version": "1.0.0",
+    "source": "speaker.mp4",
+    "start": 0,
+    "duration": 7.08,
+    "fps": 25,
+    "audio": true,
+    "beats": [
+      0.035,
+      1.08,
+      2.07,
+      2.82,
+      3.99
+    ],
+    "cover": 5.52,
+    "labels": [
+      "搜索",
+      "门店",
+      "短视频",
+      "直播"
+    ],
+    "icons": [
+      "search",
+      "store",
+      "video",
+      "live"
+    ],
+    "conclusion": "四个入口",
+    "accent": "#63db97"
+  }
+}

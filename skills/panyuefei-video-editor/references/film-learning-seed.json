@@ -1,0 +1,169 @@
+{
+  "format": "pantan.film-candidates.v1",
+  "checks": [
+    {
+      "rule_id": "transition-short-dark-seam",
+      "version": 1,
+      "category": "technical",
+      "stage": "review",
+      "scope": "global",
+      "when": "转场、变速或图层进出造成短暂的画幅变化时",
+      "action": "沿切点和图层边界看连续帧，复核突入的黑带、中央缝隙及人物是否被切断。",
+      "origin": {
+        "case_sha256": "b54323c03123b405d76dc11c476330080611bf0260336fade8de3b91ab4e222a",
+        "video_sha256": "586de2b09e7657acd09655e1ce004a8cd38d6e4a59ee5ba7c3b02ce67f2a1179",
+        "timecode": "00:03.200"
+      }
+    },
+    {
+      "rule_id": "bgm-export-audibility",
+      "version": 1,
+      "category": "technical",
+      "stage": "mix",
+      "scope": "global",
+      "when": "时间线安排了背景音乐，特别是从非零音乐源位置进入时",
+      "action": "在原生导出的配乐代表段核对实际音量，再用正常播放确认进出、同期避让及可听性。",
+      "origin": {
+        "case_sha256": "b54323c03123b405d76dc11c476330080611bf0260336fade8de3b91ab4e222a",
+        "video_sha256": "068dafe6d83c202c8e7fe5b8844199d8ac47cdc9a4d853ba5f67055d9b3cdf7d",
+        "timecode": "02:35.000"
+      }
+    },
+    {
+      "rule_id": "paired-photos-stable-frame",
+      "version": 1,
+      "category": "technical",
+      "stage": "graphics",
+      "scope": "field-event",
+      "when": "外拍段用两张照片作同一组前后对比时",
+      "action": "在同一组对比持续期间核对两张照片的边缘和标签，避免切点处突然重新缩放或换位。",
+      "origin": {
+        "case_sha256": "b54323c03123b405d76dc11c476330080611bf0260336fade8de3b91ab4e222a",
+        "video_sha256": "586de2b09e7657acd09655e1ce004a8cd38d6e4a59ee5ba7c3b02ce67f2a1179",
+        "timecode": "01:11.640"
+      }
+    },
+    {
+      "rule_id": "field-comparison-object-bounds",
+      "version": 1,
+      "category": "technical",
+      "stage": "graphics",
+      "scope": "field-event",
+      "when": "外拍中把比例不同的照片或产品放入并置画格",
+      "action": "在交付画格上看每格实际边缘，先留全主体，再用留边或局部背景处理版式。",
+      "origin": {
+        "case_sha256": "b54323c03123b405d76dc11c476330080611bf0260336fade8de3b91ab4e222a",
+        "video_sha256": "068dafe6d83c202c8e7fe5b8844199d8ac47cdc9a4d853ba5f67055d9b3cdf7d",
+        "timecode": "00:31.500"
+      }
+    },
+    {
+      "rule_id": "field-named-object-evidence",
+      "version": 1,
+      "category": "technical",
+      "stage": "materials",
+      "scope": "field",
+      "when": "旁白明确说出一个物件、标志或人物",
+      "action": "在素材原帧辨认被点名对象，写下看得见的识别特征和源时码；交付画面再复看一次。",
+      "origin": {
+        "case_sha256": "b54323c03123b405d76dc11c476330080611bf0260336fade8de3b91ab4e222a",
+        "video_sha256": "068dafe6d83c202c8e7fe5b8844199d8ac47cdc9a4d853ba5f67055d9b3cdf7d",
+        "timecode": "00:38.500"
+      }
+    },
+    {
+      "rule_id": "field-number-behind-subject",
+      "version": 1,
+      "category": "positive",
+      "stage": "graphics",
+      "scope": "field-event",
+      "when": "金额或年份是这一句的主信息，且实拍有可分层的人物、手或物件",
+      "action": "选少数关键数字做前后景遮挡；实拍主体从字前经过，再留出能读全数字的瞬间，在手机画幅上核字与动作。",
+      "origin": {
+        "case_sha256": "c8045b4b77f1a37790e68be0b7295f14f299442d09afd0687ff8c410cb676569",
+        "video_sha256": "f517081b769008ea16c4135efff7682d62591eaa2574580f028eb51ecc549e87"
+      }
+    },
+    {
+      "rule_id": "field-ride-reaction-sync",
+      "version": 2,
+      "category": "positive",
+      "stage": "mix",
+      "scope": "field",
+      "when": "行程外拍的体验因速度、黑暗等变化出现真实反应",
+      "action": "核对本人表情与该动作的同期声，将关键数秒连用，旁白在反应前后交接，现场多人声保留为现场混音。",
+      "origin": {
+        "case_sha256": "c8045b4b77f1a37790e68be0b7295f14f299442d09afd0687ff8c410cb676569",
+        "video_sha256": "f517081b769008ea16c4135efff7682d62591eaa2574580f028eb51ecc549e87"
+      }
+    },
+    {
+      "rule_id": "field-shot-action-and-viewpoint",
+      "version": 1,
+      "category": "technical",
+      "stage": "materials",
+      "scope": "field",
+      "when": "脚本要求本人完成一项动作，或点名第一视角机位",
+      "action": "在原画分别确认人物、动作、地点和机位。不同机位或地点分别交代，把信息字安排在动作之前或之后。",
+      "origin": {
+        "case_sha256": "c8045b4b77f1a37790e68be0b7295f14f299442d09afd0687ff8c410cb676569",
+        "video_sha256": "f517081b769008ea16c4135efff7682d62591eaa2574580f028eb51ecc549e87"
+      }
+    },
+    {
+      "rule_id": "field-transition-purpose",
+      "version": 1,
+      "category": "technical",
+      "stage": "editing",
+      "scope": "field",
+      "when": "外拍连续行走或相邻实拍之间考虑加擦切",
+      "action": "逐帧看离场和入场的运动方向、构图与脸；没有动作或叙事动机的硬边遮罩改用自然剪接。",
+      "origin": {
+        "case_sha256": "b54323c03123b405d76dc11c476330080611bf0260336fade8de3b91ab4e222a",
+        "video_sha256": "586de2b09e7657acd09655e1ce004a8cd38d6e4a59ee5ba7c3b02ce67f2a1179",
+        "timecode": "00:19.200"
+      }
+    },
+    {
+      "rule_id": "field-wide-ending",
+      "version": 1,
+      "category": "positive",
+      "stage": "direction",
+      "scope": "field",
+      "when": "外拍以地点或现场气氛收束，有合适横拍原片",
+      "action": "试放干净的原始横构图并铺满画布宽度，保留结束动作和环境声，比较能否承接末句。",
+      "origin": {
+        "case_sha256": "c8045b4b77f1a37790e68be0b7295f14f299442d09afd0687ff8c410cb676569",
+        "video_sha256": "f517081b769008ea16c4135efff7682d62591eaa2574580f028eb51ecc549e87"
+      }
+    },
+    {
+      "rule_id": "held-object-closeup-framing",
+      "version": 1,
+      "category": "technical",
+      "stage": "editing",
+      "scope": "field",
+      "when": "当事人举起一个对结论有意义的实物",
+      "action": "检查举物完成那一帧，同时看得清人物反应、手和物件全貌，再定裁切。",
+      "origin": {
+        "case_sha256": "b54323c03123b405d76dc11c476330080611bf0260336fade8de3b91ab4e222a",
+        "video_sha256": "068dafe6d83c202c8e7fe5b8844199d8ac47cdc9a4d853ba5f67055d9b3cdf7d",
+        "timecode": "03:21.500"
+      }
+    },
+    {
+      "rule_id": "photo-caption-clear-focal-subject",
+      "version": 1,
+      "category": "technical",
+      "stage": "graphics",
+      "scope": "field-event",
+      "when": "档案照片有较小的关键人物，又需要叠出处或说明",
+      "action": "先标出人物在最终画窗中的位置，说明避开该区域，按实际手机画面读一次。",
+      "origin": {
+        "case_sha256": "b54323c03123b405d76dc11c476330080611bf0260336fade8de3b91ab4e222a",
+        "video_sha256": "068dafe6d83c202c8e7fe5b8844199d8ac47cdc9a4d853ba5f67055d9b3cdf7d",
+        "timecode": "01:23.500"
+      }
+    }
+  ]
+}

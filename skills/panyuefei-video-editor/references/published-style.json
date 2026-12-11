@@ -1,0 +1,145 @@
+{
+  "current_reference": "xhs-published-96-20261205.json",
+  "check_rules": {
+    "bgm": [
+      "剪辑工作室复盘20261206/配乐"
+    ],
+    "opening": [
+      "阿福体脂秤-20261206/长期-每片开场英雄镜头",
+      "剪辑工作室复盘20261206/近期开场"
+    ],
+    "layout": [
+      "小红书百条拉片-20261205/最新框架"
+    ]
+  },
+  "framework_policy": "本人指定框架随最新版。使用当期同栏目近作来定结构和包装。旧作只按本段目的借节奏、证据处理、画面与声音交接。出现新的改版或本人新要求时，重新确定参照片。",
+  "current_by_recipe": {
+    "studio-analysis": [
+      3,
+      10
+    ],
+    "studio-story": [
+      1,
+      9
+    ],
+    "studio-demo": [
+      8,
+      7
+    ],
+    "field-test": [
+      5,
+      2
+    ],
+    "field-event": [
+      6,
+      9
+    ],
+    "field-interview": [
+      2,
+      6
+    ]
+  },
+  "selection_note": "这些近作用于确定本期栏目框及叙事起点。按真实题材和现场材料决定借用段落；外访可单独对照第11、71条的问答处理。",
+  "reference_frame": {
+    "id": "author-frame-202612",
+    "status": "historical_static_reference",
+    "selection": "仅回放历史工程时使用。新做同系列竖版沿用 series_frame，直接调用潘视频框.mp4。",
+    "canvas": [
+      1080,
+      1920
+    ],
+    "viewport": [
+      80,
+      380,
+      920,
+      776
+    ],
+    "viewport_format": "xywh",
+    "asset_base": "skill_root",
+    "overlay": "assets/author-frame-202612/frame.png",
+    "sha256": "d40b121432839c1ac883d16d00a5e04e683166d5c7669509f47fd37848f00a23",
+    "alpha": {
+      "viewport": 0,
+      "outside": 255
+    },
+    "subtitle_bar_xyxy": [
+      80,
+      1156,
+      1000,
+      1236
+    ],
+    "subtitle_center": [
+      540,
+      1200
+    ],
+    "subtitle_ink_target_px": 44,
+    "caption_style": {
+      "font": "PingFang SC",
+      "size_px": 67,
+      "margin_bottom_px": 686,
+      "outline_px": 0
+    },
+    "caption_calibration": "caption_style用于本机FFmpeg字幕渲染。在剪映内按实际成片字墨约44像素、中心y=1200对齐，字号按该软件单独校准。",
+    "comparison": "assets/author-frame-202612/source-comparison.jpg",
+    "comparison_sha256": "f02dd6244458fe824424ff43d104ba923d00b766cdc1116892fcedcc0bfcb215",
+    "provenance": [
+      {
+        "sample": "A",
+        "role": "extracted",
+        "source": "千问办公2.0-作者终稿.mp4",
+        "time_s": 43,
+        "source_sha256": "f1664da21ef3fdc7f6a5c67ee06c257e05e3e5171bfd806b667fb532b8c27aa4",
+        "source_frame_sha256": "ea5ebf8f5d67b4d5d78aac2b7d0eaccb83dfe447b0227064a2f3eb87db5ca1c5"
+      },
+      {
+        "sample": "B",
+        "role": "comparison",
+        "source": "王力宏戴乐奇-作者终稿.mp4",
+        "time_s": 63,
+        "source_sha256": "9653cca54eb1f9eede9ceaaa9fbbcbbb8482d3ad6d7acafff95e6a1145698616",
+        "source_frame_sha256": "08482af47108bdfa6b4358bd9060fe8c1c8f4d10e748c57951852243d99310a7"
+      }
+    ],
+    "derivation": "两份终稿均为544×960的分享压缩视频。取A的实际像素，左右各裁2像素后等比放大两倍；内容窗挖透明，旧字幕在原黑条内清除，署名、银框和外围底纹保留。B用来比对栏框。",
+    "native_editing": "把可调的内容轨放入viewport，整张RGBA框在画面上面，另将可编辑的一行对白放在subtitle_center。到实际导出的MP4核对署名、画窗和字幕。"
+  },
+  "series_frame": {
+    "id": "pan-video-frame",
+    "version": "1.0.0",
+    "status": "author_default",
+    "source_workspace_relative": "潘谈动效模板库/潘谈动态底框/潘视频框.mp4",
+    "sha256": "c76a28ec25c6a9e2c312f07caf8e09f0de0f651588c76fd973d50fa1567598ca",
+    "canvas": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 1817,
+    "viewport": [
+      82,
+      380,
+      916,
+      768
+    ],
+    "viewport_format": "xywh",
+    "subtitle_bar_xyxy": [
+      84,
+      1148,
+      998,
+      1234
+    ],
+    "subtitle_center": [
+      540,
+      1191
+    ],
+    "caption_style": {
+      "font": "PingFang SC",
+      "size_px": 67,
+      "margin_bottom_px": 695,
+      "outline_px": 0
+    },
+    "loop": "原片从零播放，超过 1817 帧按原速从头再播，跨切点不重置。",
+    "native_editing": "把潘视频框.mp4原片作为独立视频放在底层，静音且连续播放。正片和插入画面在上层覆盖青色内窗。单行字幕另铺在黑条，文字下方不加额外信息。禁止用截图或另制动效代替。",
+    "selection": "潘谈署名竖版默认。另有栏目、整条全屏、已带框和明确指定其他包装的任务按本期要求。"
+  }
+}

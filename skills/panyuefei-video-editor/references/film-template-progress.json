@@ -1,0 +1,1489 @@
+{
+  "format": "pantan.film-template-progress.v1",
+  "snapshot": "2026-12-08",
+  "records": [
+    {
+      "rank": 1,
+      "action": "点名后把声音交给乐手",
+      "source_window_s": [
+        35.8,
+        45.2
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "preserve-original-voice",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 2,
+      "action": "用一本错书把问题演出来",
+      "source_window_s": [
+        0,
+        16
+      ],
+      "review": "已抽帧对回本段",
+      "route": {
+        "family": "opening-object-question",
+        "decision": "已核动作参照"
+      },
+      "extractions": [
+        {
+          "template": "object-question-opener",
+          "version": "1.0.0",
+          "role": "终稿错书开场参照",
+          "status": "本人确认第一版并收录"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "action": "概念长成一圈真设备",
+      "source_window_s": [
+        12.0,
+        35.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "relation-diagram",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 4,
+      "action": "同一人演出两种购买动机",
+      "source_window_s": [
+        2,
+        15
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 5,
+      "action": "同一建筑的两张样张左右并看",
+      "source_window_s": [
+        48,
+        55
+      ],
+      "review": "已抽帧对回本段",
+      "route": {
+        "family": "equal-image-comparison",
+        "decision": "已核动作参照"
+      },
+      "extractions": [
+        {
+          "template": "paired-photo-comparison",
+          "version": "1.1.0",
+          "role": "实拍重剪用例",
+          "status": "本人确认修订2并收录"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "action": "点家庭档案才浮出家人",
+      "source_window_s": [
+        24,
+        28
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 7,
+      "action": "先看自己做坏的一镜",
+      "source_window_s": [
+        0,
+        26
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 8,
+      "action": "键盘到双屏再到手里的财务公仔",
+      "source_window_s": [
+        0,
+        13
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": [
+        {
+          "template": "four-records-one-deal",
+          "version": "1.0.0",
+          "role": "同句口播与原剪",
+          "status": "本人确认送审第一版并收录"
+        },
+        {
+          "template": "timeline-evidence-rewind",
+          "version": "1.0.0",
+          "role": "本次对账与早先约定的同句原剪",
+          "status": "修订三中本人选择 A 光学标尺，已收录。"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "action": "让举相机的人接住发布会资料",
+      "source_window_s": [
+        45.0,
+        78.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 10,
+      "action": "上下文移过去，原答复亮起来",
+      "source_window_s": [
+        44,
+        48
+      ],
+      "review": "已抽帧对回本段",
+      "route": {
+        "family": "source-quote-focus",
+        "decision": "已核动作参照"
+      },
+      "extractions": [
+        {
+          "template": "source-quote-focus",
+          "version": "1.0.0",
+          "role": "母片剪法参照",
+          "status": "本人已确认收录"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "action": "让提问者和回答者留在同一机位",
+      "source_window_s": [
+        52.0,
+        66.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "preserve-original-voice",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 12,
+      "action": "先给三重山道动作再进栏目",
+      "source_window_s": [
+        0,
+        10
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 13,
+      "action": "同一薄荷底专门负责解释连接",
+      "source_window_s": [
+        50.0,
+        79.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "relation-diagram",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": [
+        {
+          "template": "four-records-one-deal",
+          "version": "1.0.0",
+          "role": "门店至手机的连接动作参照",
+          "status": "本人确认送审第一版并收录"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "action": "个人经历走到概念章",
+      "source_window_s": [
+        35.0,
+        71.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 15,
+      "action": "实拍车窗调光，切到另一边的人",
+      "source_window_s": [
+        12,
+        31
+      ],
+      "review": "已抽帧对回本段",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "已核动作参照"
+      },
+      "extractions": [
+        {
+          "template": "action-to-response",
+          "version": "1.0.0",
+          "role": "发布片动作依据",
+          "status": "本人已确认收录"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "action": "先盲猜，双样张再叠到本人身前",
+      "source_window_s": [
+        4.8,
+        20
+      ],
+      "review": "已抽帧对回本段",
+      "route": {
+        "family": "equal-image-comparison",
+        "decision": "已核动作参照"
+      },
+      "extractions": [
+        {
+          "template": "paired-photo-comparison",
+          "version": "1.1.0",
+          "role": "沿用原剪参照",
+          "status": "本人确认修订2并收录"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "action": "把外界质疑贴在材料上",
+      "source_window_s": [
+        3.4,
+        7
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 18,
+      "action": "旧电视装进旧产品史",
+      "source_window_s": [
+        14.0,
+        46.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": [
+        {
+          "template": "archive-in-set",
+          "version": "送审修订1",
+          "role": "从发布片提取局部手法",
+          "status": "换题试样已生成，待本人按编号选择"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "action": "身份花字赶在孩子进画前撤走",
+      "source_window_s": [
+        1.4,
+        5.5
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "point-and-release",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 20,
+      "action": "用卧室把持续佩戴落到生活里",
+      "source_window_s": [
+        45.0,
+        72.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 21,
+      "action": "年份刻度走完才回发布会",
+      "source_window_s": [
+        48.0,
+        79.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "time-scale",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 22,
+      "action": "三窗分层进出",
+      "source_window_s": [
+        104.67,
+        112
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": [
+        {
+          "template": "three-window-relay",
+          "version": "送审修订1",
+          "role": "从发布片提取局部手法",
+          "status": "换题试样已生成，待本人按编号选择"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "action": "从展台进入自己的开店经验",
+      "source_window_s": [
+        20.0,
+        43.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 24,
+      "action": "用两种色调把类比与现场分开",
+      "source_window_s": [
+        24.0,
+        51.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 25,
+      "action": "从档案上的一句话拆到芯片原理",
+      "source_window_s": [
+        54.0,
+        81.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 26,
+      "action": "小孩指到哪个角色就看哪个展柜",
+      "source_window_s": [
+        26.0,
+        49.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "point-and-release",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 27,
+      "action": "让场次清单退回真人现场",
+      "source_window_s": [
+        28.0,
+        53.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 28,
+      "action": "经手人把屏幕交给观众",
+      "source_window_s": [
+        54.0,
+        77.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 29,
+      "action": "每换一个产品先重新认物",
+      "source_window_s": [
+        44.0,
+        72.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 30,
+      "action": "资料页逐段压暗",
+      "source_window_s": [
+        18.0,
+        39.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "source-quote-focus",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 31,
+      "action": "把女儿的一次骄傲留完整",
+      "source_window_s": [
+        13.5,
+        17
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "preserve-original-voice",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 32,
+      "action": "参数之后给人到设备的距离",
+      "source_window_s": [
+        24.0,
+        76.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 33,
+      "action": "从指屏切到把屏抬到脸边",
+      "source_window_s": [
+        30.0,
+        78.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 34,
+      "action": "文章红框接交付数字",
+      "source_window_s": [
+        89,
+        93.4
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "source-quote-focus",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 35,
+      "action": "概念插画从中缝打开实景",
+      "source_window_s": [
+        11.5,
+        12.5
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": [
+        {
+          "template": "center-seam-reveal",
+          "version": "送审修订1",
+          "role": "从发布片提取局部手法",
+          "status": "换题试样已生成，待本人按编号选择"
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "action": "剖面小屋交代办公室生活",
+      "source_window_s": [
+        42.0,
+        72.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 37,
+      "action": "增长之后立即看体验依据",
+      "source_window_s": [
+        14.0,
+        50.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 38,
+      "action": "用沙土地的纹理承接地名",
+      "source_window_s": [
+        22.0,
+        68.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 39,
+      "action": "视野里面看提示，镜片外面认设备",
+      "source_window_s": [
+        72.0,
+        102.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 40,
+      "action": "生成样片先读声明再进世界",
+      "source_window_s": [
+        119.55,
+        126.3
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 41,
+      "action": "用车内外的动作切换问题层次",
+      "source_window_s": [
+        36.0,
+        69.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 42,
+      "action": "手机读数和人脸换主次",
+      "source_window_s": [
+        58.5,
+        64.5
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": [
+        {
+          "template": "object-question-opener",
+          "version": "1.0.0",
+          "role": "跨题床套实拍换料试剪",
+          "status": "本人确认第一版并收录"
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "action": "报告整页缩成一句行动",
+      "source_window_s": [
+        58.0,
+        87.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "source-quote-focus",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 44,
+      "action": "撕纸章头直接落到第一份证据",
+      "source_window_s": [
+        52.67,
+        55.33
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 45,
+      "action": "让代际车型沿同一把标尺走",
+      "source_window_s": [
+        45.0,
+        72.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "time-scale",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": [
+        {
+          "template": "timeline-evidence-rewind",
+          "version": "1.0.0",
+          "role": "同一条标尺的推进与停读参照",
+          "status": "修订三中本人选择 A 光学标尺，已收录。"
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "action": "先让手抠座椅底座，再解释空间",
+      "source_window_s": [
+        18.0,
+        46.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 47,
+      "action": "展位试玩的手、屏、人接成一轮",
+      "source_window_s": [
+        41.0,
+        68.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 48,
+      "action": "借成排接线员把问题演出来",
+      "source_window_s": [
+        0.0,
+        18.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "opening-object-question",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 49,
+      "action": "用笔尖和陶泥交代触觉",
+      "source_window_s": [
+        24.0,
+        49.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 50,
+      "action": "一枚小圆圈让观众感到看台有多远",
+      "source_window_s": [
+        5,
+        9
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "point-and-release",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": [
+        {
+          "template": "distant-target-ring",
+          "version": "送审修订1",
+          "role": "从发布片提取局部手法",
+          "status": "换题试样已生成，待本人按编号选择"
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "action": "贴字换了，人物和办公室不切",
+      "source_window_s": [
+        12.5,
+        15.5
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 52,
+      "action": "先给原帖，再展开那条回复",
+      "source_window_s": [
+        73.5,
+        76.8
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "source-quote-focus",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 53,
+      "action": "投影上的紫卡逐一介绍角色",
+      "source_window_s": [
+        70.7,
+        73.1
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 54,
+      "action": "用袋口和实物讲工服设计",
+      "source_window_s": [
+        24.0,
+        55.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 55,
+      "action": "让同事的笑验证试玩反应",
+      "source_window_s": [
+        222,
+        233
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "preserve-original-voice",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 56,
+      "action": "给路测留出车外和提示两层",
+      "source_window_s": [
+        63.0,
+        99.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "point-and-release",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 57,
+      "action": "输入、预测、官方榜单三个画面",
+      "source_window_s": [
+        73.0,
+        113.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 58,
+      "action": "时间线长出设备，再回真实舞台",
+      "source_window_s": [
+        59.0,
+        83.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "time-scale",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 59,
+      "action": "从自己身上的动作落到绰号",
+      "source_window_s": [
+        0.0,
+        22.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 60,
+      "action": "从输电示意进入能认出的展会",
+      "source_window_s": [
+        63.0,
+        94.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 61,
+      "action": "白色报告页卷过行情线",
+      "source_window_s": [
+        67.9,
+        72
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "source-quote-focus",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 62,
+      "action": "手机整页和解说者各占一边",
+      "source_window_s": [
+        88.0,
+        123.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 63,
+      "action": "液滴穿层以后回工厂的实物",
+      "source_window_s": [
+        70.0,
+        104.0
+      ],
+      "review": "已局部复看 01:17.04–01:29.48，核对展台切入、筒壁显现剖面与退出。",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": [
+        {
+          "template": "housing-cutaway",
+          "version": "1.0.0",
+          "role": "外壳至剖面再回外形的母片",
+          "status": "本人已确认收录（006，修订1）"
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "action": "榜单临时接管整幅屏幕",
+      "source_window_s": [
+        25.0,
+        43.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "source-quote-focus",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 65,
+      "action": "翻页揭出专业选择的隐藏门槛",
+      "source_window_s": [
+        125.0,
+        159.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 66,
+      "action": "路边手机和远处建筑同框",
+      "source_window_s": [
+        66.0,
+        92.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 67,
+      "action": "从明亮会场转到代码工作台",
+      "source_window_s": [
+        34.0,
+        62.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 68,
+      "action": "亲子问答切虚焦双词卡",
+      "source_window_s": [
+        20.5,
+        26.6
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "preserve-original-voice",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 69,
+      "action": "用散字表演口述犹豫",
+      "source_window_s": [
+        10.5,
+        26.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": [
+        {
+          "template": "spoken-phrase-staging",
+          "version": "1.0.0",
+          "role": "发布片动作依据",
+          "status": "本人已确认收录"
+        }
+      ]
+    },
+    {
+      "rank": 70,
+      "action": "用图标分步画清付款关系",
+      "source_window_s": [
+        25.5,
+        34.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "relation-diagram",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 71,
+      "action": "把同一道采访题剪成回答接力",
+      "source_window_s": [
+        39.0,
+        46.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "preserve-original-voice",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 72,
+      "action": "把触感词贴回指尖",
+      "source_window_s": [
+        25.0,
+        31.1
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "point-and-release",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 73,
+      "action": "拿开场人群的口号做实声回环",
+      "source_window_s": [
+        190.0,
+        196.5
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "preserve-original-voice",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": [
+        {
+          "template": "location-sound-return",
+          "version": "送审修订1",
+          "role": "从发布片提取局部手法",
+          "status": "换题试样已生成，待本人按编号选择"
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "action": "让实物样貌接住技术名词",
+      "source_window_s": [
+        60.0,
+        67.2
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 75,
+      "action": "让来源字幕与潘的判断各占一层",
+      "source_window_s": [
+        188.0,
+        199.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 76,
+      "action": "把抽象门槛搭成三道竖牌",
+      "source_window_s": [
+        28.0,
+        35.2
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "three-object-reveal",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 77,
+      "action": "保持人物姿势让时代背景替换",
+      "source_window_s": [
+        0.0,
+        5.2
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 78,
+      "action": "用同一体验者的两次结果接现场提示",
+      "source_window_s": [
+        154.0,
+        160.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "equal-image-comparison",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 79,
+      "action": "让报告角色跑出纸面",
+      "source_window_s": [
+        100.0,
+        106.1
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 80,
+      "action": "把起点、司机、终点放进三条窄窗",
+      "source_window_s": [
+        2.5,
+        7.5
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 81,
+      "action": "用旧竖片亮边和双层字幕证明是自引",
+      "source_window_s": [
+        27.5,
+        36.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 82,
+      "action": "让手机周边的功能签轮流点亮",
+      "source_window_s": [
+        20.0,
+        26.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": [
+        {
+          "template": "interface-focus-push",
+          "version": "1.0.0",
+          "role": "发布片动作依据",
+          "status": "本人已确认收录"
+        }
+      ]
+    },
+    {
+      "rank": 83,
+      "action": "保留原车窗与角标再圈出路面目标",
+      "source_window_s": [
+        112.0,
+        119.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "point-and-release",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 84,
+      "action": "指出任务，再在同一播放器看到结果",
+      "source_window_s": [
+        169.0,
+        177.0
+      ],
+      "review": "已抽帧对回本段",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "已核动作参照"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 85,
+      "action": "用指尖把硬件展柜接到软件操作",
+      "source_window_s": [
+        49.0,
+        56.0
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 86,
+      "action": "把客户名单放进一圈",
+      "source_window_s": [
+        124,
+        132
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "relation-diagram",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 87,
+      "action": "先让机器人递完咖啡",
+      "source_window_s": [
+        0,
+        9
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 88,
+      "action": "整车分解后拼回一个词",
+      "source_window_s": [
+        0,
+        6
+      ],
+      "review": "已抽帧对回本段",
+      "route": {
+        "family": "opening-object-question",
+        "decision": "已核动作参照"
+      },
+      "extractions": [
+        {
+          "template": "object-question-opener",
+          "version": "1.0.0",
+          "role": "终稿拆车开场参照",
+          "status": "本人确认第一版并收录"
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "action": "消息围上来，任务单接住",
+      "source_window_s": [
+        95,
+        104
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 90,
+      "action": "让日期列跟着实测向上走",
+      "source_window_s": [
+        215,
+        226
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "time-scale",
+        "decision": "待审反复出现的剪法"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 91,
+      "action": "最后半拍让书法字接手",
+      "source_window_s": [
+        203,
+        209.95
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 92,
+      "action": "先认整块屏，再跟手指读局部",
+      "source_window_s": [
+        61,
+        74
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": "observed-action-response",
+        "decision": "待复看能否补同类"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 93,
+      "action": "用一个动画人物演完焦虑",
+      "source_window_s": [
+        0,
+        10
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 94,
+      "action": "行业等级先提问再上尺子",
+      "source_window_s": [
+        176,
+        184
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    },
+    {
+      "rank": 95,
+      "action": "两家媒体的原页和释义分别出现",
+      "source_window_s": [
+        74,
+        85
+      ],
+      "review": "已抽帧对回本段",
+      "route": {
+        "family": "source-quote-focus",
+        "decision": "已核动作参照"
+      },
+      "extractions": [
+        {
+          "template": "source-quote-focus",
+          "version": "1.0.0",
+          "role": "母片剪法参照",
+          "status": "本人已确认收录"
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "action": "用两个相反的字收财报",
+      "source_window_s": [
+        226,
+        230.55
+      ],
+      "review": "已有全时长拉片；本轮待局部复看",
+      "route": {
+        "family": null,
+        "decision": "留作单片参考"
+      },
+      "extractions": []
+    }
+  ]
+}

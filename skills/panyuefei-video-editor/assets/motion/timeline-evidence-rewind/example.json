@@ -1,0 +1,10 @@
+{
+  "fps": 30,
+  "frames": 180,
+  "travel": [2.35, 3.65],
+  "stops": [
+    {"value": "01", "label": "一月", "note": "首次发布"},
+    {"value": "02", "label": "二月"},
+    {"value": "03", "label": "三月", "note": "本次回顾"}
+  ]
+}

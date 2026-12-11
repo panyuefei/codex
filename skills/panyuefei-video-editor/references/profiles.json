@@ -1,0 +1,128 @@
+{
+  "format": "panyuefei.edit-recipes.v1",
+  "families": [
+    {"id": "studio", "label": "口播主导", "decision": "删除现场镜头后，仍能从连续的本人讲述听懂主张；资料、录屏或回忆在指定句子提供证据。"},
+    {"id": "field", "label": "外拍主导", "decision": "拍到的动作、人物原话或现场变化决定叙事顺序；拿掉其中的关键事件，口播也讲不清发生了什么。"}
+  ],
+  "selection": {
+    "routing": "先看决定叙事顺序的是讲述还是事件，再选一项主剪法。展会可以剪成棚内行业解读，办公室也可以剪成一次连续外拍实测。混合素材按段借用另一剪法，保留主片的人物与声音连续性。",
+    "conflict": "当次明确要求优先，之后查同类已认可的模板和适用例外。缺少决定选型的证据时先做临时选择，写明所缺素材或拟比对的开场。",
+    "status": "historical_prior 表示有历史片例可参照；design_candidate 表示从相邻片型提出，待本类型案例验证。两种都可作为初剪起点。可默认调用的个人模板另由用户的长期确认和模板版本记录决定。",
+    "initial_comparisons": [
+      {"when": "口播提到具体报告、产品或动作", "vary": "在读出关键词前一拍切证据，或先看本人讲完短句再切", "hold_constant": "同一口播和真实证据", "inspect": "观众第一次听到关键词时能否定位原文或对象，判断落点是否仍在本人语气上。"},
+      {"when": "外拍第一句附近有连续动作与可辨原声", "vary": "第一帧入框，或让动作满屏落稳再上框", "hold_constant": "同一现场片段、声音和字幕文本", "inspect": "动作是否完整，手机上能否认出环境，上框有没有打断原声重音。"}
+    ]
+  },
+  "recipes": [
+    {
+      "id": "studio-analysis", "family": "studio", "label": "行业判断与资料解读", "status": "historical_prior",
+      "signals": ["连续口播提出判断", "报告、数字或原话可查", "会场素材主要用于佐证"],
+      "opening": "选一个能从原件上指出来的反常发现，把最能说明问题的一行或一句与第一句口播配对。",
+      "cutting": "去掉重复起头和废弃论点；读数时让镜头停到数字、单位、比较基准都读完，再切回本人解释意义。",
+      "evidence": "把每个关键判断配到报告页码、截图区域或现场源时码。素材只证明发言者说过时，画面用发言者和必要上下文。",
+      "sound": "讲判断时以前景人声为主；引用现场发言时把原句放出来，保住听众辨认说话人的上下文。",
+      "captions": "对白按短句和气口断开；资料放大时留出来源、年份与单位，把论点条移到证据阅读区以外。",
+      "ending": "回到开场数字、表格或那个提出问题的人，让本人用末句交代这项变化影响谁。",
+      "avoid": ["用氛围画面代替被引用的证据", "为了定时换镜提前切掉原文"],
+      "review": ["一倍速在手机尺寸能读出结论凭什么成立吗？", "删掉一处花字以后，论证还缺哪一步？"],
+      "source_ids": ["storage-study", "historical20-v13", "films15-business"]
+    },
+    {
+      "id": "studio-story", "family": "studio", "label": "个人经历与人物叙事", "status": "historical_prior",
+      "signals": ["本人讲述一段已经发生的经历", "旧物、档案、家人或同事在场", "关系或选择有变化"],
+      "opening": "从一件留到今天的东西、一个已做出的决定或一句真实的原话开始，马上让观众知道它和本人是什么关系。",
+      "cutting": "删掉重复交代背景的句子；为说完后的迟疑、对视或笑留一拍，依照同一人物的经历安排插叙。",
+      "evidence": "对齐档案日期、人物身份与实际事件。私人旧图可以呈现当时的关系；真实通话用本段对应的画面，聊天遮住无关身份。",
+      "sound": "用原话、呼吸或熟悉的物件声连接过去与现在。情绪转折处先试听去掉音乐的版本。",
+      "captions": "保留说话人本来的用词、自嘲与转折。旧聊天、对话字幕、主持人判断各自只承载一层信息。",
+      "ending": "回到开头的照片、旧名或关系，以它现在的样子或当事人最后一句话结束。",
+      "avoid": ["拿示意聊天冒充原始对话", "在情绪停顿上连续叠入花字或音效"],
+      "review": ["不听解释能看出开场与末镜的关系发生了什么变化吗？", "对方的反应是否出自这一刻？"],
+      "source_ids": ["films15-personal", "historical20-v20"]
+    },
+    {
+      "id": "studio-demo", "family": "studio", "label": "棚内实操与软件演示", "status": "historical_prior",
+      "signals": ["有任务输入、操作、可检查的产物", "桌面录屏与主持人判断交替", "同事或真实用户可验证结果"],
+      "opening": "先亮出实际任务或差异足够明显的结果，再让观众认出是自己或同事遇到了什么麻烦。",
+      "cutting": "缩掉等待加载和重复操作，留下输入、关键操作、结果三处因果。同一任务的失败和修正保持先后。",
+      "evidence": "裁到真正改变的字段、账本或窗口；需要对比时以同一对象的运行前后状态并排，保留必要条件。",
+      "sound": "保留真实交办声和结果出来时的反应；录屏操作音只在有助于定位动作时突出。",
+      "captions": "面板上有关键结果时把对白移出那个区域；花字只指向一次改变的按钮、数字或状态。",
+      "ending": "用产物接受检查的瞬间收束，例如当事人核完账后的回答，或回到桌上那份已改变的工作。",
+      "avoid": ["固定小窗压小关键字段", "用下一次成功的画面覆盖前一次失败的结果"],
+      "review": ["能否在手机上按先后指出输入、操作、真实结果？", "操作省略后还会误以为结果瞬间发生吗？"],
+      "source_ids": ["historical20-v16-17", "films15-demo"]
+    },
+    {
+      "id": "field-event", "family": "field", "label": "走访、展会与发布现场", "status": "historical_prior",
+      "signals": ["地点、舞台、展位或人群参与叙事", "关键时刻有可用的同期声", "人在现场移动或指认对象"],
+      "opening": "选一个只有此地此刻才会出现的动作、舞台原话或物件；如需定位，用一个空间镜头接到具体人或展位。",
+      "cutting": "跟手指、走向、视线或原声落点切。重复扫展缩短；让观众能从全景找到近景在拍什么，再用本人解释其意义。",
+      "evidence": "标清舞台、人物和地点；官方镜头配到对应事件。现场无相应动作时退回能证明的素材。",
+      "sound": "保住一个可辨的舞台声、脚步或人群反应，用连续底声接机位。口播进来时降低环境音，关键词仍留清楚。",
+      "captions": "字幕避开展位名、桌牌、演出字幕和指向的位置。姓名标与已烧进外来素材的旧包装分别检查。",
+      "ending": "回到看过的舞台、门牌或带来判断的当事人，补完这趟到现场才知道的结论。",
+      "avoid": ["拿不相干的激烈动作给展会开头", "一路用旁白盖住活动原声"],
+      "review": ["外拍开头能辨出人在何处、正在发生什么吗？", "棚内口播和现场声音的切换有没有吞掉关键一句？"],
+      "source_ids": ["historical20-v5-7-10", "films15-event", "rokid-comparison"]
+    },
+    {
+      "id": "field-test", "family": "field", "label": "产品上手与场景实测", "status": "historical_prior",
+      "signals": ["身体操作或环境变化本身就是证据", "能看见操作前后", "第一视角与旁观机位可互证"],
+      "opening": "从手、产品和环境的实际关系入片，让观众看清准备试什么，以及怎样算发生了变化。",
+      "cutting": "保住起手、接触、变化和第一反应。长操作可省略等待；切换视角时核对同一物件、同一轮测试与前后状态。",
+      "evidence": "先给看清手和产品的关系，再给近景或真实第一视角。实拍样张比较从举设备、指向或一句现场原话接到照片，保住地点、视角和连贯的原声。照片已经说明结果时，留住它让人看清。数据贴到对应物件；功能成功或失败均保留原条件。",
+      "sound": "有区分作用的触感声、环境变化声和使用者原话优先；把讲解移到关键动作的前后。",
+      "captions": "给译文、读数、开关状态留位置。用单个标注指出变化前后，保持产品界面字可读。",
+      "ending": "回到同一物件兑现了什么，如从手里的裸玻璃到装上的车窗；判断注明这一轮测试适用的条件。",
+      "avoid": ["跨不同测试轮次拼出一次连续成功", "把真实动作裁到画外再用动画代替"],
+      "review": ["静音回看，能说出是谁做了什么、物件怎么变了吗？", "对照前后是同一个对象和可比条件吗？", "回听实拍比较的引句，看这一拍前后还能否认出现场、设备与被拿来看的照片。"],
+      "source_ids": ["historical20-v8-15", "films15-field", "field-comparison-author-feedback"]
+    },
+    {
+      "id": "field-interview", "family": "field", "label": "现场对谈与人物回应", "status": "design_candidate",
+      "signals": ["一句回答改变判断", "可还原提问与回应", "表情、视线或迟疑需要保留"],
+      "opening": "选择一段不依赖删去的前提也能成立的原话，交代说话人和他面对的事。需要上下文时先留提问。",
+      "cutting": "按问答回合和语义剪，给反应留余量。插物件或反打时核对受访者、轮次和视线，保留限定语与犹豫。",
+      "evidence": "标出提问和回答的源入出点；反应镜对应同一次交谈。受访者陈述的数字如需外推，另配可核对依据。",
+      "sound": "先保证双人都听清。重叠说话有意义时保留，利用同场底声跨机位，避免把别处的笑声贴给当事人。",
+      "captions": "按轮次辨认说话人，必要时在首次出现处写明身份；保留否定词、条件和让步，不替对方润成更强的断言。",
+      "ending": "停在得到回答后的具体反应、选择或未解之问；若由本人补判断，先让对方把话说完整。",
+      "avoid": ["抽取半句话反转原意", "把同一天另一段反应硬接到关键回答后"],
+      "review": ["把关键问答对回原片，能否保留原意和前提？", "哪个停顿帮助理解说话人的态度？"],
+      "source_ids": ["historical20-v16-17", "historical20-v20", "films15-event"]
+    }
+  ],
+  "packaging": [
+    {
+      "id": "green-grid", "research_id": "teal_grid", "label": "青绿网格", "status": "historical_prior",
+      "when": "走访、家中或实物验证需要保留环境方位；可用部分棚拍案例复核。",
+      "parameters": {"frame_style": "teal_grid", "nameplate_anchor": "below_thesis_left", "thesis_style": "black_on_white_teal_outline", "entry_options": ["from_first_frame", "after_fullscreen_action"], "caption_options": ["separate_dialogue", "inside_picture_outline"], "protect": ["source_text", "speaker_face", "action_object"], "calibration": {"logo_asset": null, "font_file": null, "palette_srgb": null, "content_box_norm": null, "caption_box_norm": null, "entry_frame": null}},
+      "exception": "动作开头可延迟上框，进入时机按本镜决定。分屏段可改为画内白字黑边，主包装继续沿用。",
+      "source_ids": ["historical20-packaging", "historical20-v20"]
+    },
+    {
+      "id": "silver-board", "research_id": "silver_panel", "label": "银板与顶部姓名标", "status": "historical_prior",
+      "when": "在演出、棚内人像、产品资料与录屏间切换，需要统一姓名和论点的位置；源文字可读性优先。",
+      "parameters": {"frame_style": "rounded_silver_panel", "nameplate_anchor": "top", "thesis_style": "white_on_black", "entry_options": ["from_first_frame"], "caption_options": ["separate_dialogue", "inside_picture_outline"], "protect": ["source_text", "host_nameplate", "studio_prop", "source_credit"], "calibration": {"logo_asset": null, "font_file": null, "palette_srgb": null, "content_box_norm": null, "caption_box_norm": null, "entry_frame": null}},
+      "exception": "可让真实截图在重点句放大，姓名标须按本条设计保持可读。主持人圆窗避开数据与原图署名。",
+      "source_ids": ["historical20-packaging", "rokid-comparison"]
+    }
+  ],
+  "sources": {
+    "field-comparison-author-feedback": "002 首版送审后本人指出，双图动画抽离了实拍情境。今后实拍对比段先看人物、器材、环境和当地原声的关系。",
+    "storage-study": "《制作风格研究与模板用法》§5 与 WorkBuddy 交接。存储手剪片的报告原文和大会现场是资料镜头的参考；镜头时长来自交接。",
+    "rokid-comparison": "《制作风格研究与模板用法》§3、§5。分别记录 WorkBuddy 的对标/v2、Grok 的手剪对照和本机检查的 v4。",
+    "historical20-packaging": "《历史20例对照》主包装与第一帧统计，含12条常规网格、1条延迟入网格与7条银板。",
+    "historical20-v13": "《历史20例对照》video13 昆仑芯，颁奖现场原声与本人判断的关系。",
+    "historical20-v20": "《历史20例对照》video20 女儿 WorkBuddy，同一通视频电话、工作台、原话与上下分屏。",
+    "historical20-v16-17": "《历史20例对照》video16 秒哒写字楼与 video17 千问办公财务，账本交办、对账与真实回应。",
+    "historical20-v5-7-10": "《历史20例对照》video5 讯飞1024、video7 云栖阿里、video10 极氪柴古唐斯，榜单、舞台与外拍开场。",
+    "historical20-v8-15": "《历史20例对照》video8 手持玻璃到装车窗、video15 我爸 WATCH-D 手腕表带变化。",
+    "films15-business": "《成片视觉指纹 v2》15片历史复盘，棒球 AI 视频从特效追到账本；样本跨平台。",
+    "films15-personal": "同份15片复盘，《我杀死了锌财经》和景德镇，旧名、旧物与人的变化。",
+    "films15-demo": "同份15片复盘，AI 键盘、WorkBuddy 与 DuMate，输入与结果、录屏的竖屏可读性及同事的反应。",
+    "films15-event": "同份15片复盘，黑客松的现场与参赛者原声潜力；对谈剪法属于待验证扩展。",
+    "films15-field": "同份15片复盘，骑士制服的穿戴与街头、Rokid 的第一视角实测。"
+  }
+}

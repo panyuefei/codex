@@ -1,0 +1,1974 @@
+{
+  "format": "panyuefei.motion-library.v1",
+  "templates": [
+    {
+      "id": "pan-video-frame",
+      "name": "潘视频框 · 动态底框",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人提供底框原文件，要求这一系列默认直接播放并收录。",
+      "match": {
+        "tags": [
+          "潘视频框",
+          "潘谈底框",
+          "动态底框",
+          "漂浮白字",
+          "银框",
+          "潘越飞",
+          "栏目底框"
+        ],
+        "object_count": 0,
+        "layer": "background"
+      },
+      "reference": {
+        "title": "潘越飞本人提供的潘视频框.mp4",
+        "preferred_sample_sha256": "c76a28ec25c6a9e2c312f07caf8e09f0de0f651588c76fd973d50fa1567598ca",
+        "master_seconds": [
+          0,
+          60.56666666666667
+        ]
+      },
+      "fixed": [
+        "整条底轨只引用同一份原视频，保留白字漂移、银框和上方署名。",
+        "正片放入中间窗口，字幕单独留在下方黑条。"
+      ],
+      "inputs": [
+        "潘视频框.mp4 原件、本期正片与内窗素材、本期字幕"
+      ],
+      "adjust": [
+        "按成片长度使用，底框本身不重制。跨主镜、插镜和字幕保持同一时钟。"
+      ],
+      "boundaries": [
+        "其他栏目、已经带框或明确指定全屏时不重复套框。",
+        "不用静态截图，不让底框静音轨覆盖口播，黑条以下不再加信息。"
+      ],
+      "review": [
+        "检查白字是否持续移动、换镜是否跳回第一帧、源片超过一分钟后的循环和正片四边。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/潘谈动态底框",
+        "engine_relative_to_skill": "scripts/editor.py",
+        "delivery": "直接引用本人提供的 MP4，放在正片下层。原文件保存在本机模板库。"
+      }
+    },
+    {
+      "id": "three-object-reveal",
+      "version": "1.0.0",
+      "current": true,
+      "name": "三项逐词揭示",
+      "match": {
+        "tags": [
+          "三项逐词揭示",
+          "三项对照",
+          "三物拆解"
+        ],
+        "object_count": 3,
+        "selection_needs_spoken": true,
+        "context_match": {
+          "any": [
+            [
+              "三个|三种|三项",
+              "分别|第一|、.+、"
+            ]
+          ],
+          "reason": "三件不同物品分次出现，必须与原声同序。"
+        }
+      },
+      "approval": "作者选中阿福同声对照的新版，作为这一段的质量参照。新题材的适配由导演逐段决定。",
+      "reference": {
+        "title": "阿福体脂秤 · 我减掉的是什么",
+        "master_seconds": [
+          76.52,
+          83.0
+        ],
+        "sample_master_seconds": [
+          75.72,
+          83.72
+        ],
+        "sample_keyword_onsets_seconds": [
+          3.72,
+          4.42,
+          5.26
+        ],
+        "sample_focus_checks_seconds": [
+          3.72,
+          4.44,
+          5.28
+        ],
+        "sample_conclusion_check_seconds": 6.6,
+        "preferred_sample_sha256": "42576d29fe47a7831acf6c1ecfd015351e7f59a7714c96d403dd6a4b8448f0e3",
+        "previous_sample_sha256": "d376b381700f789f736b8b97a5a5e98033d80a96c183040824c71c9dddeaa077"
+      },
+      "fixed": [
+        "先呈现提问针对的事物",
+        "沿同一空间运动线依次交给被点名的对象",
+        "最后拉开让三项共同回答提问"
+      ],
+      "inputs": [
+        "真实一句话和三个词的起音，显示名称与口语不同时，可用 spoken_terms 逐项对应原声",
+        "总物件或总场景",
+        "三个可辨的画面对象",
+        "本期结论",
+        "真实栏目内窗"
+      ],
+      "adjust": [
+        "素材和模型",
+        "三个对象及标签",
+        "机位开始横移和到位的时刻",
+        "色彩、中文行长、内窗与结尾停留"
+      ],
+      "boundaries": [
+        "三个名词未形成值得看清的区别时退回口播或实拍。",
+        "需要核查原始界面、现场表情或真实数据的画面保留原证据。视觉示意应可辨。"
+      ],
+      "review": [
+        "原声念到每个名词时，在手机尺寸逐个指认主物。",
+        "检查前后两个景别的运动方向与上一物件退出的时机。",
+        "真实字幕和物件都能读清，结论留足读完的时间。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/三项逐词揭示/",
+        "engine_relative_to_skill": "assets/motion/three-object-reveal/render.py",
+        "delivery": "在剪映中可调整渲好的动效片段及独立保留的原声、常规字幕。改物件、相机和片内花字时从本机工程重渲。"
+      },
+      "versioning": "工程按版本保存。具体方案绑定 id@version；返工应沿用已定版本，升级时用同声对照和新版本号。"
+    },
+    {
+      "id": "source-quote-focus",
+      "version": "1.0.0",
+      "current": true,
+      "name": "原文标重点",
+      "match": {
+        "tags": [
+          "原文标重点",
+          "原文引证",
+          "原页定位"
+        ],
+        "requires_source_page": true
+      },
+      "approval": "001 送审后本人明确回复「收录」。",
+      "reference": {
+        "sources": [
+          {
+            "rank": 10,
+            "seconds": [
+              44,
+              48
+            ],
+            "seen": "聊天页纵移到答复，黄条沿文字方向走一次，原句停在屏上。"
+          },
+          {
+            "rank": 95,
+            "seconds": [
+              74,
+              85
+            ],
+            "seen": "德国 BILD 页有蓝色选区，法国 Auto Plus 页用黄条；回到德文页再叠中文释义。"
+          }
+        ],
+        "examples": [
+          {
+            "name": "体重报告",
+            "page": "国家卫生健康委办公厅《体重管理指导原则（2024 年版）》附件第 1 页",
+            "quote": "为 34.3%和 16.4%",
+            "sha256": "caab17220ae7c2ae5ded5d2094422596b54ec9d1319c785ce94be21ae542f35d"
+          },
+          {
+            "name": "转发原帖",
+            "page": "IT之家转引的 X 帖截图，定位到 Elon Musk 的评语",
+            "quote": "Impressive",
+            "sha256": "0ad3202daaa5a634e506131b5a89b9a6276c359a147e76863117e10844cbbbf4"
+          }
+        ]
+      },
+      "fixed": [
+        "交代当前原页的出处",
+        "运镜落到真实引文的坐标",
+        "强调一次，停留到可读"
+      ],
+      "inputs": [
+        "source_page.source 为画面可追溯出处；asset 为原页文件或素材标识",
+        "page_text 为该页可核对的逐字摘录，quote 是其中连续的原句",
+        "渲染时指定原页、原句位置与本期口播时码"
+      ],
+      "adjust": [
+        "原页、选区和来源标注",
+        "推进幅度、强调色、译注或数字说明",
+        "起音、划亮与读完的时间"
+      ],
+      "boundaries": [
+        "只有转述时等原件或采用其他剪法。",
+        "切换来源时，所选原文、署名和译注分别归到对应页面。"
+      ],
+      "review": [
+        "在报告的该段 motion_checks 填与本段一致的 source、quote、cut_out。",
+        "cues 按原页、强调、停读依次填 object、timecode 和真实画面观察。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/原文标重点/",
+        "engine_relative_to_skill": "assets/motion/source-quote-focus/render.py",
+        "delivery": "本机引擎可重渲栏目内窗，剪映中可替换片段；推进、划亮和页内注释从本期配置修改。"
+      },
+      "versioning": "锁定 source-quote-focus@1.0.0。另一次可运行候选的收录另行送审。"
+    },
+    {
+      "id": "paired-photo-comparison",
+      "version": "1.1.0",
+      "current": true,
+      "name": "实拍样张比较",
+      "match": {
+        "tags": [
+          "实拍样张比较",
+          "双机样张实测",
+          "现场样张对比"
+        ],
+        "requires_field_take": true
+      },
+      "approval": "002 修订二送审后，作者回复「可以 下一个」。采用实拍中举设备、看结果的版本。",
+      "reference": {
+        "sources": [
+          {
+            "rank": 5,
+            "seconds": [
+              44.88,
+              50.96
+            ],
+            "seen": "悉尼原片配同场相机补镜。举双机对准歌剧院，随后把两块真实亮屏递到面前。"
+          },
+          {
+            "rank": 16,
+            "seconds": [
+              13.0,
+              18.96
+            ],
+            "seen": "福清原剪的举机动作和海边口述，白边样片依次进入，手、设备和海岸仍在。两张图各自的设备归属未核实。"
+          }
+        ],
+        "preferred_sample_sha256": "500c26f81e0df37f02320dca8eab972116c6c1b007edc4c39c7f204f40ad462c",
+        "examples": [
+          {
+            "name": "悉尼 · 双机递屏",
+            "sha256": "371e965752f2b3731b86d6f545ff670912f253f259060b5a19deb8a51212741b"
+          },
+          {
+            "name": "福清 · 保留原剪",
+            "sha256": "99e9ec8d0c0495d2da0df97007dcd6aea5a23ecbeb95f7652fd6298223d9e8d1"
+          }
+        ]
+      },
+      "fixed": [
+        "交代拍摄者、设备和所在的现场",
+        "跟着本句实录看手上或眼前的两份真实结果",
+        "原剪能让人看清时保留其手势、声音和构图"
+      ],
+      "inputs": [
+        "spoken 填本期实录的引句",
+        "field_take 填 source、action、result，逐项给出源片和源时段、实际动作、能看见的比较结果",
+        "现场反应所需段可同时标 requires_original_footage"
+      ],
+      "adjust": [
+        "实拍片源、动作入出点、样张相对位置和原话",
+        "本期栏目的内容窗与字幕带",
+        "需要机型标签或测试条件时对回原件"
+      ],
+      "boundaries": [
+        "同一次实拍的对应关系以现场素材为准。",
+        "如只能提供两张脱离现场的图片，重新选择剪法。",
+        "两张照片举证时保住人物和手上的信息。"
+      ],
+      "review": [
+        "field_source 填本段 field_take.source，和入选的真实镜头对回。",
+        "cues 按「现场动作」「实际结果」给出时码与观察。对着同句原声看手、脸、设备和背景是否仍能辨认，cut_out 交代收镜时留下什么。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/实拍样张比较/",
+        "engine_relative_to_skill": "assets/motion/paired-photo-comparison/render.py",
+        "delivery": "底片保留一次节目混音，补入经核对的现场画面；本机按两套正式配置重渲。"
+      },
+      "versioning": "本次锁定 paired-photo-comparison@1.1.0。此前被退修的双图动画保留在送审历史。"
+    },
+    {
+      "id": "object-question-opener",
+      "version": "1.0.0",
+      "current": true,
+      "name": "物件演出开头的问题",
+      "match": {
+        "tags": [
+          "物件演出开头的问题",
+          "物件开场",
+          "物件出题"
+        ],
+        "requires_object_opener": true
+      },
+      "approval": "本人对 003 第一版明确回复「收录 下一个」。",
+      "reference": {
+        "sources": [
+          {
+            "rank": 2,
+            "seconds": [
+              0,
+              15.6
+            ],
+            "seen": "书架上一本书引出整条书廊，光落到单个书脊，潘用本期原话接住问题。末八帧为收全该句沿用当前画面。"
+          },
+          {
+            "rank": 88,
+            "seconds": [
+              0,
+              6.77
+            ],
+            "seen": "银车部件分开再合回，拼好车标题与摊手的真人接上。原剪节选保留当期版式。"
+          },
+          {
+            "rank": 42,
+            "seconds": [
+              28.64,
+              30.36
+            ],
+            "seen": "换题新剪把真实铺床套的手提到片头，接 6.76–12.72 秒的本人节目原声。两次同项目拍摄属剪辑重组。"
+          }
+        ],
+        "preferred_sample_sha256": "470cb4d1cc865b1458173db6f3885de360d37d2127d023e3a76b11afc7ce7d8c",
+        "examples": [
+          {
+            "name": "床套实拍开场",
+            "sha256": "470cb4d1cc865b1458173db6f3885de360d37d2127d023e3a76b11afc7ce7d8c"
+          },
+          {
+            "name": "一本错书原剪参照",
+            "sha256": "ff39355f47c003ec980a9aa13f6c0a117286a59746254a4a951449c6c855a80c"
+          },
+          {
+            "name": "拼好车原剪节选",
+            "sha256": "a1171c6cf40ca9e0701770115b373d7296a5caefdbbcbdf3431aa73d5c9d4d75"
+          }
+        ]
+      },
+      "fixed": [
+        "先能认出本期的物件",
+        "物件发生一个和本题有关、遮住花字仍然可见的变化",
+        "在观众看清后由真人接话"
+      ],
+      "inputs": [
+        "spoken 为本次实录；object_opener 提供 object、question、change、pickup、source、material。pickup 取自 spoken 的连续原话。",
+        "每镜准备已拍或提前做完的片段、源入点与帧数，以及一段连续原声",
+        "源文件中的特定条件与现场反应需按实拍保留"
+      ],
+      "adjust": [
+        "每期重新选择物件、变化、问题和真人接话时刻",
+        "近景取到哪里、栏目视窗、字幕和画外音",
+        "接话后可按需要回一个细节或结果"
+      ],
+      "boundaries": [
+        "这一版重编已备好的镜头。三维、AIGC 等示意画面按当期题意另行制作。",
+        "须完整使用本次实录举证的段落只允许实拍模式。",
+        "同产品不同日期的镜头按实际素材记载其来源。"
+      ],
+      "review": [
+        "对回 pickup、material 和切出接点。",
+        "在「物件」「变化」「真人接话」的实际成片时码指认对象、动作与原声，并确认变化在真人解释前看得清。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/物件演出开头的问题/",
+        "engine_relative_to_skill": "assets/motion/object-question-opener/render.py",
+        "delivery": "从本期素材、音轨和有序镜头配置重渲。底片已有栏目框时保留整幅；新剪按本期实际视窗与字幕合成。"
+      },
+      "versioning": "本次收录 object-question-opener@1.0.0，固定版式样片仅供相应栏目参考。"
+    },
+    {
+      "id": "four-records-one-deal",
+      "version": "1.0.0",
+      "current": true,
+      "name": "一笔生意，四个名字",
+      "match": {
+        "tags": [
+          "一笔生意，四个名字",
+          "四份记录归一",
+          "凭据归并"
+        ],
+        "object_count": 4,
+        "selection_needs_spoken": true,
+        "requires_common_record": true,
+        "context_match": {
+          "any": [
+            [
+              "同一笔|同一个项目|一笔生意",
+              "四[个张份]|台账|合同编号|发票号"
+            ]
+          ],
+          "reason": "同一笔业务跨载体核对，最后同框归一。"
+        }
+      },
+      "approval": "作者对 004 第一版回复「收录」。",
+      "reference": {
+        "sources": [
+          {
+            "rank": 8,
+            "seconds": [
+              31.24,
+              46.2
+            ],
+            "seen": "从抛蓝夹接入四个字段。千问原剪提供原声和栏目框。"
+          },
+          {
+            "rank": 13,
+            "seconds": [
+              49.36,
+              54.2
+            ],
+            "seen": "从门店向手机画连线，保留前一个位置。"
+          }
+        ],
+        "preferred_sample_sha256": "a26c49367cb671a8284048aead14502b5882727146cf5be6d66be640f0869cf8",
+        "examples": [
+          {
+            "name": "千问原声动效",
+            "sha256": "a26c49367cb671a8284048aead14502b5882727146cf5be6d66be640f0869cf8"
+          },
+          {
+            "name": "千问同句原剪",
+            "sha256": "71d85f0b38dcc43d5cc2fc6257fe9a0a3e5dcaca363037ac852b839e614ab9d4"
+          },
+          {
+            "name": "同一条视频换题",
+            "sha256": "e27edd5a0998831754d447b10fa0cf83061a24d29ea8ee7f42f4ce79ca8fbc59"
+          }
+        ]
+      },
+      "fixed": [
+        "从引出问题的真人动作接入，沿同一张桌面找到四个字段。",
+        "先让字段可见，念到时画红线。",
+        "在末词前退镜，让四条线与同一归属同屏。"
+      ],
+      "inputs": [
+        "objects 为原声顺序下的四个字段；spoken 和必要的 spoken_terms 取自本期实录。",
+        "record_group 给共同对象 center、归属依据 source、与四个字段对应的四份载体 carriers。",
+        "工程配置给聚焦及落词时码、回拉时段和总时长。"
+      ],
+      "adjust": [
+        "四份载体、字段、共同对象",
+        "各词起音、回拉、节目段长和纸张纹理"
+      ],
+      "boundaries": [
+        "四种标识须确实属于同一对象。",
+        "纸张示意只显示字段，举证另接实拍或可核的原件。"
+      ],
+      "review": [
+        "按原声检查四个字段的实际划线时点。",
+        "写出中心对象、归属依据、尾幅四路连线和末词可读性。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/一笔生意四个名字/",
+        "engine_relative_to_skill": "assets/motion/four-records-one-deal/render.py",
+        "delivery": "独立无声内窗跟随本期原声。在剪映中可替换图层，改字段和运镜时用源配置重渲。"
+      },
+      "versioning": "four-records-one-deal@1.0.0 对应 004 送审修订 1。"
+    },
+    {
+      "id": "timeline-evidence-rewind",
+      "version": "1.0.0",
+      "current": true,
+      "name": "光学标尺",
+      "match": {
+        "tags": [
+          "光学标尺",
+          "时间回溯",
+          "版本回溯",
+          "沿时间尺找回约定"
+        ],
+        "object_count": 2,
+        "selection_needs_spoken": true,
+        "requires_time_rewind": true,
+        "spoken_triggers": [
+          "翻出当时",
+          "翻出了当时",
+          "回溯版本",
+          "翻旧约定",
+          "翻出原话",
+          "翻出了原话",
+          "三个月前的群聊"
+        ]
+      },
+      "approval": "005 修订三，作者在光学与丝印两个尺面之间明确回复「选 a」，选定 A 光学标尺。",
+      "reference": {
+        "sources": [
+          {
+            "rank": 8,
+            "seconds": [
+              123.93,
+              142.33
+            ],
+            "seen": "原剪提供本次账目与三个月前群聊的同句原声和栏目框。"
+          },
+          {
+            "rank": 45,
+            "seconds": [
+              42.56,
+              50.44
+            ],
+            "seen": "时间刻度与对应车型共用一条轴。"
+          }
+        ],
+        "preferred_sample_sha256": "c3a7f63ba2aac2df423ac7ab4fb417667a77e2c38bbffc48bd0a7dfe71c29b84",
+        "examples": [
+          {
+            "name": "光学标尺 · 本人选定的尺面",
+            "sha256": "c3a7f63ba2aac2df423ac7ab4fb417667a77e2c38bbffc48bd0a7dfe71c29b84"
+          },
+          {
+            "name": "千问 · 放回原片",
+            "sha256": "3e48e33f68481515cd41c921514024c4b03eeaac1ca66847bc6f58379b00b319"
+          },
+          {
+            "name": "千问 · 同句原剪",
+            "sha256": "913d017d7e161229051443cec4fa6bfbb6c9b6439478e3fd652b033017527a99"
+          },
+          {
+            "name": "换题 · 版本回溯",
+            "sha256": "2938d54b2302a90e603c1259a89bde1ce1cf0a705dc1cfe0f54788998fa7bee1"
+          },
+          {
+            "name": "替换图层 · 无声内容窗",
+            "sha256": "c53cd551506ec6aedea958e1832f19917e7421f5cf01baf1f27f5eae80d227d9"
+          }
+        ]
+      },
+      "fixed": [
+        "红色读线与玻璃读数镜固定，金属尺面带着刻度和标签移动。",
+        "从本期起点朝过去的目标行进，标签与刻度沿同一根轴移动。",
+        "停到目标刻位时让读数与该条记录的出处同时可读。"
+      ],
+      "inputs": [
+        "objects 写起点与目标两项，spoken 写本期原声，spoken_terms 可将两个尺面简称映射到实际说法。",
+        "time_rewind.source 填过去这笔记录的出处，按原声调整 travel、frames、fps。",
+        "各站按从早到晚写入 stops，依次填写大数字、短标签和必要的出处刻注。"
+      ],
+      "adjust": [
+        "起点与终点、途经刻位数、读数、单位及出处",
+        "启程、减速与停稳的时间、节目段长"
+      ],
+      "boundaries": [
+        "适合内容确实发生回溯的讲解段，读数、来源随本期素材核实。",
+        "展示历史聊天或真实操作时继续接可核实的原件。"
+      ],
+      "review": [
+        "按本期声音逐项检查起点、目标和出处停读，确认读线固定，运动时的中间站仍可辨。",
+        "在手机展示大小核查终点刻注、稳定停留及返回原素材的接点。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/光学标尺/",
+        "engine_relative_to_skill": "assets/motion/timeline-evidence-rewind/render.py",
+        "delivery": "交独立无声横轴图层与可重新渲染的尺面配置，保留本期栏目框、字幕和节目声。"
+      },
+      "versioning": "timeline-evidence-rewind@1.0.0 对应 005 修订三的 A 光学尺面。"
+    },
+    {
+      "id": "housing-cutaway",
+      "version": "1.0.0",
+      "current": true,
+      "name": "外壳推近看内部",
+      "match": {
+        "tags": [
+          "外壳推近看内部",
+          "剖面解释",
+          "器件内部原理",
+          "外壳剖面"
+        ],
+        "object_count": 3,
+        "selection_needs_spoken": true,
+        "requires_cutaway": true
+      },
+      "approval": "本人对 006 第一版回复「收录」。",
+      "reference": {
+        "sources": [
+          {
+            "rank": 63,
+            "seconds": [
+              77.04,
+              89.48
+            ],
+            "seen": "圆筒的外缘留在画面，剖面展示筒内的两层，随后退出。"
+          }
+        ],
+        "preferred_sample_sha256": "1d507d4d690718d3c0c7b461ee27e183242922c18f5917928da1e67c181f3d71",
+        "examples": [
+          {
+            "name": "镜头光圈换题试样",
+            "sha256": "1d507d4d690718d3c0c7b461ee27e183242922c18f5917928da1e67c181f3d71"
+          },
+          {
+            "name": "飞鹤发布片原剪",
+            "sha256": "4ab6310a5688a2274a7f9e4483e377e3cfe1e8e0b8a009340a1a259da28ee7a5"
+          }
+        ]
+      },
+      "fixed": [
+        "先让人认出外壳，推进时至少留一个固定标记。",
+        "在同一视轴露出内部，让内部变化产生看得见的结果。",
+        "给结果留半拍，再沿原路退出。"
+      ],
+      "inputs": [
+        "本期外观、结构依据及动作结果，写明 cutaway.source 和 cutaway.anchor。",
+        "objects 为物件、内件、结果三个词，spoken_terms 对应本期原声。"
+      ],
+      "adjust": [
+        "外层与剖面素材、叶片或结构参数、声画六个接点、返回实拍的位置。"
+      ],
+      "boundaries": [
+        "镜头叶片演示为通用原理示意。品牌实测和具体机械结构须对回本期素材。"
+      ],
+      "review": [
+        "核查固定的外形参照、部件的真实运动、结果停读，以及退出后接哪一帧实拍。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/外壳推近看内部",
+        "engine_relative_to_skill": "assets/motion/housing-cutaway/出片.py",
+        "delivery": "交可换题的画面、重渲配置与分轨声音。"
+      },
+      "versioning": "006 修订 1"
+    },
+    {
+      "id": "spoken-phrase-staging",
+      "name": "口述散字",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人回复「三个都收录」，确认本批送审修订1。",
+      "match": {
+        "tags": [
+          "口述散字",
+          "迟疑改口",
+          "口播问句花字"
+        ],
+        "evidence_block": {
+          "key": "phrase_take",
+          "fields": [
+            "source",
+            "protected_area"
+          ],
+          "by_phrase": true
+        },
+        "object_count": 0,
+        "selection_needs_spoken": true
+      },
+      "reference": {
+        "sources": [
+          {
+            "rank": 69,
+            "seconds": [
+              11.84,
+              27.2
+            ],
+            "seen": "先留人物，再随原声出词；问号落在句尾；进入求证时让旧词退场。"
+          }
+        ],
+        "preferred_sample_sha256": "a4d960b39c5b9b7904399d40b156774d4ea91a62e948fa8ca19507750c6d180c",
+        "examples": [
+          {
+            "name": "乐奇 · 从猜测到求证",
+            "sha256": "a4d960b39c5b9b7904399d40b156774d4ea91a62e948fa8ca19507750c6d180c"
+          },
+          {
+            "name": "微信输入法 · 边说边想",
+            "sha256": "bc7f744ab8ab820b39738f7833dded3c936a80bba28e08052d23dffa08375b06"
+          }
+        ]
+      },
+      "fixed": [
+        "先留人物，再随原声出词",
+        "问号落在句尾",
+        "进入求证时让旧词退场"
+      ],
+      "inputs": [
+        "本期有停连的原声、关键词的出入时点、脸和手的保护区。"
+      ],
+      "adjust": [
+        "按本期素材重设时间点和位置，保持原声与信息落点对齐。"
+      ],
+      "boundaries": [
+        "密集的规格宣读适合常规字幕。"
+      ],
+      "review": [
+        "每个词是否踩中起音、字号是否适合手机、退场是否给下一句让位。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/口述散字",
+        "engine_relative_to_skill": "assets/motion/spoken-phrase-staging/render.py",
+        "delivery": "交独立换题配置、渲染工程和本期成片片段。"
+      }
+    },
+    {
+      "id": "interface-focus-push",
+      "name": "界面跟着口播走",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人回复「三个都收录」，确认本批送审修订1。",
+      "match": {
+        "tags": [
+          "界面跟着口播走",
+          "实机字段推进"
+        ],
+        "evidence_block": {
+          "key": "interface_take",
+          "fields": [
+            "source",
+            "target",
+            "result",
+            "cue"
+          ],
+          "spoken_anchor": "cue",
+          "cues": [
+            "整页",
+            "目标行",
+            "结果"
+          ]
+        },
+        "object_count": 0,
+        "selection_needs_spoken": true
+      },
+      "reference": {
+        "sources": [
+          {
+            "rank": 82,
+            "seconds": [
+              17.97,
+              27.9
+            ],
+            "seen": "先认页面；原声点到字段再推近；停读后退回真实结果。"
+          }
+        ],
+        "preferred_sample_sha256": "76cf344aaea00046176116cb02b1a575f53617fb51e1426f3ba8c1ec89377cf7",
+        "examples": [
+          {
+            "name": "千问办公 · 选中财务群",
+            "sha256": "76cf344aaea00046176116cb02b1a575f53617fb51e1426f3ba8c1ec89377cf7"
+          },
+          {
+            "name": "微信小店 · 找到功能卡片",
+            "sha256": "80016e10cc97a2b48a280456bf895f3779c4c59993c3074c8e7abe08e8e994e5"
+          }
+        ]
+      },
+      "fixed": [
+        "先认页面",
+        "原声点到字段再推近",
+        "停读后退回真实结果"
+      ],
+      "inputs": [
+        "真实屏幕素材、要看的行、真实勾选或修改结果及对应原声。"
+      ],
+      "adjust": [
+        "按本期素材重设时间点和位置，保持原声与信息落点对齐。"
+      ],
+      "boundaries": [
+        "优先使用本期原始录屏。拍屏模糊到无法辨认字段时重新取材。"
+      ],
+      "review": [
+        "在手机尺寸核对字段与结果，在放大和退出两处重新核对隐私遮挡。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/界面跟着口播走",
+        "engine_relative_to_skill": "assets/motion/interface-focus-push/出片.py",
+        "delivery": "交独立换题配置、渲染工程和本期成片片段。"
+      }
+    },
+    {
+      "id": "action-to-response",
+      "name": "实拍动作接回应",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人回复「三个都收录」，确认本批送审修订1。",
+      "match": {
+        "tags": [
+          "实拍动作接回应",
+          "同期动作见结果"
+        ],
+        "evidence_block": {
+          "key": "action_take",
+          "fields": [
+            "source",
+            "contact",
+            "result",
+            "sound"
+          ],
+          "cues": [
+            "动作前",
+            "接触",
+            "回应"
+          ]
+        },
+        "object_count": 0,
+        "selection_needs_spoken": false
+      },
+      "reference": {
+        "sources": [
+          {
+            "rank": 15,
+            "seconds": [
+              12.0,
+              31.4
+            ],
+            "seen": "建立手和物的位置；切近看到动作真正起效；回现场留当事人反应。"
+          }
+        ],
+        "preferred_sample_sha256": "11e9d36305e9c69e8b163bc9299da8de48452a37a8460bc81b0d99d1669f5965",
+        "examples": [
+          {
+            "name": "悉尼 · 推门进园",
+            "sha256": "11e9d36305e9c69e8b163bc9299da8de48452a37a8460bc81b0d99d1669f5965"
+          },
+          {
+            "name": "蔚来 · 车窗内外回应",
+            "sha256": "a71e59c5c1a2f290bcd849c903c572050fe0248a59629ead76c6ae9e0028ad23"
+          }
+        ]
+      },
+      "fixed": [
+        "建立手和物的位置",
+        "切近看到动作真正起效",
+        "回现场留当事人反应"
+      ],
+      "inputs": [
+        "现场源时段、接触位置、可看见的结果及连续同期声。"
+      ],
+      "adjust": [
+        "按本期素材重设时间点和位置，保持原声与信息落点对齐。"
+      ],
+      "boundaries": [
+        "两个不相关的表情不能充当操作结果。"
+      ],
+      "review": [
+        "动作前后手、物件、固定参照的位置同向；同期声连续。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/实拍动作接回应",
+        "engine_relative_to_skill": "assets/motion/action-to-response/render.py",
+        "delivery": "交独立换题配置、渲染工程和本期成片片段。"
+      }
+    },
+    {
+      "id": "paper-perspective-number",
+      "name": "纸面透视关键数字",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人对微信小店 407% 纸面透视 B 版回复「收录」。",
+      "match": {
+        "tags": [
+          "纸面透视",
+          "关键数字",
+          "口播揭数",
+          "单个关键数字",
+          "数字落点"
+        ],
+        "evidence_block": {
+          "key": "number_card",
+          "fields": [
+            "scope",
+            "metric",
+            "value",
+            "event",
+            "source",
+            "spoken_number"
+          ],
+          "spoken_anchor": "spoken_number",
+          "supports_original_footage": false,
+          "cues": [
+            "交代口径",
+            "数字落稳",
+            "读完接出"
+          ]
+        },
+        "object_count": 1,
+        "selection_needs_spoken": true,
+        "context_match": {
+          "any": [
+            [
+              "同比|增幅|翻了|增长了|达到|涨了|相当于",
+              "[0-9一二三四五六七八九十百]+(?:[.]\\d+)?(?:%|％|倍|万|亿)"
+            ]
+          ],
+          "reason": "当句只强调一个关键数时，检查口径、来源和重音。"
+        }
+      },
+      "reference": {
+        "sources": [
+          {
+            "title": "微信小店 · 潘谈",
+            "seconds": [
+              66.44,
+              70.6
+            ],
+            "seen": "口播里的单个数值以两页显示，已对齐本人原声和两侧剪点。"
+          }
+        ],
+        "preferred_sample_sha256": "bea2388345b38a995ca60cd32574f217ebccb96364f9dfed22970eb07525fa7b",
+        "examples": [
+          {
+            "name": "微信小店 407% · 认可 B 版",
+            "sha256": "bea2388345b38a995ca60cd32574f217ebccb96364f9dfed22970eb07525fa7b"
+          },
+          {
+            "name": "微信小店 407% · A/B 手机对照",
+            "sha256": "b6c9c0537b2bbc4fa2150d3401ac59a91334b22eace692bd0d61d6fb06503a61"
+          }
+        ]
+      },
+      "fixed": [
+        "墨绿页先读统计范围和指标",
+        "暖白纸面接出一个关键数值，按口播重音落稳",
+        "保住单位与统计口径，读完后接回真人或下一镜"
+      ],
+      "inputs": [
+        "统计范围、指标、数值及单位、活动或统计期、数据出处、实录中念数字的用词与落点。"
+      ],
+      "adjust": [
+        "按实录里的重音决定上卡时间，按栏目内容窗调整统计口径的字号。"
+      ],
+      "boundaries": [
+        "适合解释一个数字。证明真实交易或实际操作时，保留能辨认来源的原画。",
+        "本机渲染需要作者已授权的原始个人包和运行缓存。"
+      ],
+      "review": [
+        "交代口径、数字落稳、读完接出三处按语音核验。",
+        "手机上读清统计范围、数值和单位。下一次制作时同步对白字幕，复看换页处口径的可读性。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/纸面透视关键数字",
+        "engine_relative_to_skill": "assets/motion/paper-perspective-number/render.py",
+        "delivery": "在授权 Mac 上重渲内容窗，可在剪映时间线移动或替换整卡。",
+        "upstream": {
+          "template": "template-02-expanded",
+          "version": "2.7.22-alpha.7",
+          "author": "adunext",
+          "source": "MotionGit"
+        }
+      }
+    },
+    {
+      "id": "motiongit-tech-explainer",
+      "name": "酷炫科技风 · 口播讲解",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "作者指定收录 MotionGit 原包 385712@0.2.44-alpha.15，中文试样用于核验本机调用。",
+      "match": {
+        "tags": [
+          "酷炫科技风",
+          "科技口播",
+          "科技流程示意",
+          "进度环"
+        ],
+        "evidence_block": {
+          "key": "tech_explainer",
+          "fields": [
+            "concept",
+            "cue",
+            "reveal"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": false,
+          "cues": [
+            "出现主题",
+            "变化落点",
+            "接回正文"
+          ]
+        },
+        "object_count": 1,
+        "selection_needs_spoken": true
+      },
+      "reference": {
+        "sources": [
+          {
+            "title": "作者指定的 MotionGit 原包 385712",
+            "upstream_version": "0.2.44-alpha.15"
+          }
+        ],
+        "approved_package_identity_sha256": "26b96ef2adf58b3249deaf387b5ba6fb6b5c234019932ed2fb1b0d12e1536b07"
+      },
+      "fixed": [
+        "先认出要解释的对象",
+        "按口播呈现变化，给结果留出可读时间",
+        "接回真人或当期操作画面"
+      ],
+      "inputs": [
+        "已确认的讲解短句、要表达的变化、原声落点；进度环示例可换标题、数值和单位。"
+      ],
+      "adjust": [
+        "按本期画幅和原声调整时长；示意数据在画面注明。"
+      ],
+      "boundaries": [
+        "真实操作及真实产品界面须用本期原始资料举证。",
+        "默认由持有授权的 Mac 渲染。"
+      ],
+      "review": [
+        "按出现主题、变化落点、接回正文三处核对口播与画面；用手机尺寸复查数字、单位和标签。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/酷炫科技风口播",
+        "engine_relative_to_skill": "assets/motion/motiongit-tech-explainer/render.py",
+        "delivery": "用本机授权包根据当前口播重渲，将输出放入剪辑工程。",
+        "upstream": {
+          "template": "385712",
+          "version": "0.2.44-alpha.15",
+          "source": "MotionGit",
+          "layout": "1080×1920"
+        }
+      }
+    },
+    {
+      "id": "motiongit-card-table-shuffle",
+      "name": "牌桌洗牌",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "2026-12-09 本人指定收录 MotionGit 发行版 1.0.0-rc.9。本期实拍组合为试剪案例。",
+      "match": {
+        "tags": [
+          "四表对账",
+          "多项点名",
+          "卡片归组"
+        ],
+        "evidence_block": {
+          "key": "card_sequence",
+          "fields": [
+            "cue",
+            "carriers",
+            "common_record"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": false,
+          "cues": [
+            "听见触发语",
+            "信息读清",
+            "接回现场"
+          ]
+        },
+        "selection_needs_spoken": true,
+        "context_match": {
+          "any": [
+            [
+              "项目名|合同号|合同编号|发票号",
+              "回款|打款户名|开票|台账"
+            ],
+            [
+              "多张卡|四张表|四份凭据",
+              "同一|一笔|归到|对应"
+            ]
+          ],
+          "reason": "多种凭据逐张呈现，需要确认同一笔业务。"
+        }
+      },
+      "reference": {
+        "sources": [
+          {
+            "title": "本人指定的 MotionGit 原包 card-table-shuffle",
+            "upstream_version": "1.0.0-rc.9"
+          }
+        ],
+        "approved_package_identity_sha256": "fd95fe5a6bfe5ba3b008b98d1d3b86431baa6b9af9d76677e06cfd95dc828b3f"
+      },
+      "fixed": [
+        "先让观众看到潘手里的文件夹，再让每张牌接一个名词，最后留出四张牌的同框。"
+      ],
+      "inputs": [
+        "四个名称、对应表单、共同指向的业务和原声时间点"
+      ],
+      "adjust": [
+        "跟本期原声调整出入点、字号和信息停留时长。"
+      ],
+      "boundaries": [
+        "证明真实操作或现场反应时，优先保留原镜头。原包仅在持有授权的电脑使用。"
+      ],
+      "review": [
+        "手机宽度检查标题、数字、单位和字幕；同声回看原剪，比较信息可读性。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/牌桌洗牌",
+        "engine_relative_to_skill": "assets/motion/motiongit-card-table-shuffle/render.py",
+        "delivery": "按目录中的调用说明，使用本机授权版本重渲。",
+        "upstream": {
+          "template": "card-table-shuffle",
+          "version": "1.0.0-rc.9",
+          "source": "MotionGit",
+          "layout": "1920×1080"
+        }
+      }
+    },
+    {
+      "id": "motiongit-news-desk",
+      "name": "快讯台",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "2026-12-09 本人指定收录 MotionGit 发行版 1.0.0-rc.9。本期实拍组合为试剪案例。",
+      "match": {
+        "tags": [
+          "现场简报",
+          "多条事实",
+          "连续数据"
+        ],
+        "evidence_block": {
+          "key": "field_bulletin",
+          "fields": [
+            "cue",
+            "facts",
+            "footage"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": false,
+          "cues": [
+            "听见触发语",
+            "信息读清",
+            "接回现场"
+          ]
+        },
+        "selection_needs_spoken": true,
+        "context_match": {
+          "any": [
+            [
+              "预算|造价|实际花|实际成本",
+              "倍|亿|万元",
+              "最后|实际|花了|超支"
+            ],
+            [
+              "先后|三组|三笔",
+              "数据|数[字据]|事实"
+            ]
+          ],
+          "reason": "同一段的多笔数字按口播分次看，读清再换。"
+        }
+      },
+      "reference": {
+        "sources": [
+          {
+            "title": "本人指定的 MotionGit 原包 news-desk",
+            "upstream_version": "1.0.0-rc.9"
+          }
+        ],
+        "approved_package_identity_sha256": "8f074abbc4cb69f6f524530bbc933dc81a9b58e9ae98cd2d8720ada43d56cbf3"
+      },
+      "fixed": [
+        "同屏只设一个主数字。彩票使用张数作单位，和前两笔澳元金额清楚区分。"
+      ],
+      "inputs": [
+        "多条彼此不同的事实、单位、出现次序、现场动态素材"
+      ],
+      "adjust": [
+        "跟本期原声调整出入点、字号和信息停留时长。"
+      ],
+      "boundaries": [
+        "证明真实操作或现场反应时，优先保留原镜头。原包仅在持有授权的电脑使用。"
+      ],
+      "review": [
+        "手机宽度检查标题、数字、单位和字幕；同声回看原剪，比较信息可读性。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/快讯台",
+        "engine_relative_to_skill": "assets/motion/motiongit-news-desk/render.py",
+        "delivery": "按目录中的调用说明，使用本机授权版本重渲。",
+        "upstream": {
+          "template": "news-desk",
+          "version": "1.0.0-rc.9",
+          "source": "MotionGit",
+          "layout": "1440×1080"
+        }
+      }
+    },
+    {
+      "id": "motiongit-cool-3d-intro",
+      "name": "3D 口播开场",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "2026-12-09 本人指定收录 MotionGit 发行版 1.0.0。本期实拍组合为试剪案例。",
+      "match": {
+        "tags": [
+          "英雄开场",
+          "第一视角揭题",
+          "口播片头"
+        ],
+        "evidence_block": {
+          "key": "title_hook",
+          "fields": [
+            "cue",
+            "title",
+            "payoff"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": false,
+          "cues": [
+            "听见触发语",
+            "信息读清",
+            "接回现场"
+          ]
+        },
+        "selection_needs_spoken": true,
+        "context_match": {
+          "any": [
+            [
+              "第一视角|亲眼看到|从我的视角",
+              "开场|带你看|看到了|登台|第一眼"
+            ]
+          ],
+          "reason": "开场提出一个问题，交回真实第一视角。"
+        }
+      },
+      "reference": {
+        "sources": [
+          {
+            "title": "本人指定的 MotionGit 原包 cool-3d-intro",
+            "upstream_version": "1.0.0"
+          }
+        ],
+        "approved_package_identity_sha256": "9f183e5a66964aa7a0041bc1931a885439a26a9a2a72c25d23ed9934d3fe6a4c"
+      },
+      "fixed": [
+        "听到事件原声后短暂揭题，让随后的第一视角完成回答。"
+      ],
+      "inputs": [
+        "短标题、副标题、强调色、原声切入点、接回的实拍镜头"
+      ],
+      "adjust": [
+        "跟本期原声调整出入点、字号和信息停留时长。"
+      ],
+      "boundaries": [
+        "证明真实操作或现场反应时，优先保留原镜头。原包仅在持有授权的电脑使用。"
+      ],
+      "review": [
+        "手机宽度检查标题、数字、单位和字幕；同声回看原剪，比较信息可读性。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/3D口播开场",
+        "engine_relative_to_skill": "assets/motion/motiongit-cool-3d-intro/render.py",
+        "delivery": "按目录中的调用说明，使用本机授权版本重渲。",
+        "upstream": {
+          "template": "cool-3d-intro",
+          "version": "1.0.0",
+          "source": "MotionGit",
+          "layout": "1920×1080"
+        }
+      }
+    },
+    {
+      "id": "motiongit-dark-console",
+      "name": "科技控制台 · 口播讲解",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "2026-12-09 本人指定收录 MotionGit 发行版 2.7.21-alpha.4。本期实拍组合为试剪案例。",
+      "match": {
+        "tags": [
+          "版本对照",
+          "新旧能力",
+          "流程拆解"
+        ],
+        "evidence_block": {
+          "key": "version_compare",
+          "fields": [
+            "cue",
+            "before",
+            "after"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": false,
+          "cues": [
+            "听见触发语",
+            "信息读清",
+            "接回现场"
+          ]
+        },
+        "selection_needs_spoken": true,
+        "context_match": {
+          "any": [
+            [
+              "1[.]0|以前|旧版|过去",
+              "2[.]0|现在|新版",
+              "升级|能|新增|支持|可以|变成"
+            ]
+          ],
+          "reason": "对照新旧能力，不代替真实操作录屏。"
+        }
+      },
+      "reference": {
+        "sources": [
+          {
+            "title": "本人指定的 MotionGit 原包 template-04-dark-console",
+            "upstream_version": "2.7.21-alpha.4"
+          }
+        ],
+        "approved_package_identity_sha256": "7a6f7bbb43152a25f85d5a50ea00a0832cb48ee7b5ffc258e776b2b7a5dfe8f0"
+      },
+      "fixed": [
+        "把版本、行为、变化对齐。涉及真实产品行为的段落接产品实录。"
+      ],
+      "inputs": [
+        "两个版本、各自的动作、主讲人原话、操作证据"
+      ],
+      "adjust": [
+        "跟本期原声调整出入点、字号和信息停留时长。"
+      ],
+      "boundaries": [
+        "证明真实操作或现场反应时，优先保留原镜头。原包仅在持有授权的电脑使用。"
+      ],
+      "review": [
+        "手机宽度检查标题、数字、单位和字幕；同声回看原剪，比较信息可读性。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/科技控制台",
+        "engine_relative_to_skill": "assets/motion/motiongit-dark-console/render.py",
+        "delivery": "按目录中的调用说明，使用本机授权版本重渲。",
+        "upstream": {
+          "template": "template-04-dark-console",
+          "version": "2.7.21-alpha.4",
+          "source": "MotionGit",
+          "layout": "1920×1080"
+        }
+      }
+    },
+    {
+      "id": "motiongit-ai-office-kit",
+      "name": "科技办公类解说 · AI Office Explainer Kit",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "2026-12-09 本人指定收录 MotionGit 发行版 0.3.0。本期滑块组合供试看。",
+      "match": {
+        "tags": [
+          "办公能力图解",
+          "办公版本变化",
+          "工作流解说"
+        ],
+        "evidence_block": {
+          "key": "office_explanation",
+          "fields": [
+            "cue",
+            "relation",
+            "source"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": false,
+          "cues": [
+            "引出关系",
+            "出现变化",
+            "读完接出"
+          ]
+        },
+        "selection_needs_spoken": true,
+        "context_match": {
+          "any": [
+            [
+              "群里|协作|办公|表格|文档",
+              "任务|处理|汇总|工作流|关联|接活",
+              "自动|一起|同时|主动|直接"
+            ]
+          ],
+          "reason": "展示办公角色或流程之间的关系，实测要看原录屏。"
+        }
+      },
+      "reference": {
+        "sources": [
+          {
+            "title": "本人提供的 MotionGit 原包 ai-office-kit",
+            "upstream_version": "0.3.0"
+          }
+        ],
+        "approved_package_identity_sha256": "7afd031256004eecb785b070c5e765e00019915a86bc5cae88d770a1e9947cae"
+      },
+      "fixed": [
+        "确认口播想让观众读懂的关系后再选场景。讲版本变化时，让分界线滑动与新能力的原声对齐。"
+      ],
+      "inputs": [
+        "本期概念、事实出处、对应口播，及一个匹配的图形场景。"
+      ],
+      "adjust": [
+        "原生为 1920×1080，手机端按栏目画框局部取景；在实际画幅下检查文字。"
+      ],
+      "boundaries": [
+        "讲 UI 如何操作或核实具体回答时，使用当期真实录屏举证；图解只负责提炼。"
+      ],
+      "review": [
+        "在变化前、变化中、读完后各核查一帧，保留同声对照。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/科技办公解说",
+        "engine_relative_to_skill": "assets/motion/motiongit-ai-office-kit/render.py",
+        "delivery": "本机经发行核验，从作者随包的场景渲染入口换题导出。",
+        "upstream": {
+          "template": "ai-office-kit",
+          "version": "0.3.0",
+          "source": "MotionGit",
+          "layout": "1920×1080"
+        }
+      }
+    },
+    {
+      "id": "host-metric",
+      "name": "真人手势与数据同框",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人指定开发并收录此类模板。试样尚未逐条选版，不视作长期审美偏好。",
+      "match": {
+        "tags": [
+          "真人手势与数据同框",
+          "手势报数",
+          "口播大数字",
+          "数字同框"
+        ],
+        "evidence_block": {
+          "key": "composite",
+          "fields": [
+            "cue",
+            "source",
+            "focus"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": true,
+          "cues": [
+            "页面入场",
+            "数字落位",
+            "手势同框"
+          ]
+        },
+        "selection_needs_spoken": true
+      },
+      "reference": {
+        "title": "微信小店 · 人工终稿",
+        "master_seconds": [
+          69.1,
+          72.93
+        ],
+        "sources": [
+          {
+            "title": "微信小店 · 人工终稿",
+            "seconds": [
+              69.1,
+              72.93
+            ]
+          }
+        ]
+      },
+      "fixed": [
+        "报数时让数据和手势同时成立。左侧放场景实录，右侧保留讲述者，数字靠近动作落下。"
+      ],
+      "inputs": [
+        "本期真实口播、原素材与源入点、实际内容窗、关键词及时间、人物或界面关注区域"
+      ],
+      "adjust": [
+        "换题后校核素材位置和重音，按本期画面修改节拍与布局参数，先试渲再选用。"
+      ],
+      "boundaries": [
+        "看得清举起的手、单位和场景，页面只证明使用场景，统计口径需另有依据。"
+      ],
+      "review": [
+        "看得清举起的手、单位和场景，页面只证明使用场景，统计口径需另有依据。",
+        "把相邻两句和原镜一起复核。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/真人手势与数据同框",
+        "engine_relative_to_skill": "assets/motion/host-composite/render.py",
+        "preset": "host-metric",
+        "delivery": "本机换参渲染。保留原片、参数与渲染源，内部特效修改后重渲。"
+      }
+    },
+    {
+      "id": "behind-title",
+      "name": "人物背后巨型标题",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人指定开发并收录此类模板。试样尚未逐条选版，不视作长期审美偏好。",
+      "match": {
+        "tags": [
+          "人物背后巨型标题",
+          "背后大字",
+          "人像遮挡",
+          "巨型标题"
+        ],
+        "evidence_block": {
+          "key": "composite",
+          "fields": [
+            "cue",
+            "source",
+            "focus"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": true,
+          "cues": [
+            "真人起势",
+            "标题展开",
+            "前景遮挡"
+          ]
+        },
+        "selection_needs_spoken": true,
+        "context_match": {
+          "any": [
+            [
+              "人物|真人|头发|人像",
+              "遮住|遮挡|背后",
+              "标题|大字"
+            ]
+          ],
+          "reason": "核对遮挡关系，真人与标题分层。"
+        }
+      },
+      "reference": {
+        "title": "微信小店 · 人工终稿",
+        "master_seconds": [
+          44.5,
+          46.15
+        ],
+        "sources": [
+          {
+            "title": "微信小店 · 人工终稿",
+            "seconds": [
+              44.5,
+              46.15
+            ]
+          }
+        ]
+      },
+      "fixed": [
+        "用逐帧人像遮罩分离前后景，大字从身后展开，保留摊手和脸。"
+      ],
+      "inputs": [
+        "本期真实口播、原素材与源入点、实际内容窗、关键词及时间、人物或界面关注区域"
+      ],
+      "adjust": [
+        "换题后校核素材位置和重音，按本期画面修改节拍与布局参数，先试渲再选用。"
+      ],
+      "boundaries": [
+        "发丝、手部轮廓没有闪边，字仍能读全。人像遮罩不可用时先补遮罩，不把字压在人脸上。"
+      ],
+      "review": [
+        "发丝、手部轮廓没有闪边，字仍能读全。人像遮罩不可用时先补遮罩，不把字压在人脸上。",
+        "把相邻两句和原镜一起复核。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/人物背后巨型标题",
+        "engine_relative_to_skill": "assets/motion/host-composite/render.py",
+        "preset": "behind-title",
+        "delivery": "本机换参渲染。保留原片、参数与渲染源，内部特效修改后重渲。"
+      }
+    },
+    {
+      "id": "host-list",
+      "name": "真人缩窗与多项列举",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人指定开发并收录此类模板。试样尚未逐条选版，不视作长期审美偏好。",
+      "match": {
+        "tags": [
+          "真人缩窗与多项列举",
+          "真人缩窗",
+          "真人列举",
+          "手势清单"
+        ],
+        "evidence_block": {
+          "key": "composite",
+          "fields": [
+            "cue",
+            "source",
+            "focus"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": true,
+          "cues": [
+            "收窗",
+            "点数",
+            "齐读"
+          ]
+        },
+        "selection_needs_spoken": true
+      },
+      "reference": {
+        "title": "微信小店 · 人工终稿",
+        "master_seconds": [
+          46.15,
+          49.36
+        ],
+        "sources": [
+          {
+            "title": "微信小店 · 人工终稿",
+            "seconds": [
+              46.15,
+              49.36
+            ]
+          }
+        ]
+      },
+      "fixed": [
+        "景别连续收进小窗，镜内人物保持动态，短标签跟着列举节奏逐个到位。"
+      ],
+      "inputs": [
+        "本期真实口播、原素材与源入点、实际内容窗、关键词及时间、人物或界面关注区域"
+      ],
+      "adjust": [
+        "换题后校核素材位置和重音，按本期画面修改节拍与布局参数，先试渲再选用。"
+      ],
+      "boundaries": [
+        "不要切断点数动作。逐词检查顺序、最后一项停留及还原景别。"
+      ],
+      "review": [
+        "不要切断点数动作。逐词检查顺序、最后一项停留及还原景别。",
+        "把相邻两句和原镜一起复核。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/真人缩窗与多项列举",
+        "engine_relative_to_skill": "assets/motion/host-composite/render.py",
+        "preset": "host-list",
+        "delivery": "本机换参渲染。保留原片、参数与渲染源，内部特效修改后重渲。"
+      }
+    },
+    {
+      "id": "gesture-words",
+      "name": "环绕人物的关键词",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人指定开发并收录此类模板。试样尚未逐条选版，不视作长期审美偏好。",
+      "match": {
+        "tags": [
+          "环绕人物的关键词",
+          "环绕花字",
+          "指向花字",
+          "关键词围绕"
+        ],
+        "evidence_block": {
+          "key": "composite",
+          "fields": [
+            "cue",
+            "source",
+            "focus"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": true,
+          "cues": [
+            "首词",
+            "次词",
+            "全部落位"
+          ]
+        },
+        "selection_needs_spoken": true
+      },
+      "reference": {
+        "title": "微信小店 · 人工终稿",
+        "master_seconds": [
+          81.25,
+          85.89
+        ],
+        "sources": [
+          {
+            "title": "微信小店 · 人工终稿",
+            "seconds": [
+              81.25,
+              85.89
+            ]
+          }
+        ]
+      },
+      "fixed": [
+        "依次把词放到手势指向附近的空处，保留人物中心和麦克风。"
+      ],
+      "inputs": [
+        "本期真实口播、原素材与源入点、实际内容窗、关键词及时间、人物或界面关注区域"
+      ],
+      "adjust": [
+        "换题后校核素材位置和重音，按本期画面修改节拍与布局参数，先试渲再选用。"
+      ],
+      "boundaries": [
+        "核三次指向和标签落位，避开脸、手、字幕。不同机位应重新设置锚点。"
+      ],
+      "review": [
+        "核三次指向和标签落位，避开脸、手、字幕。不同机位应重新设置锚点。",
+        "把相邻两句和原镜一起复核。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/环绕人物的关键词",
+        "engine_relative_to_skill": "assets/motion/host-composite/render.py",
+        "preset": "gesture-words",
+        "delivery": "本机换参渲染。保留原片、参数与渲染源，内部特效修改后重渲。"
+      }
+    },
+    {
+      "id": "phone-popout",
+      "name": "手机页面局部浮出",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人指定开发并收录此类模板。试样尚未逐条选版，不视作长期审美偏好。",
+      "match": {
+        "tags": [
+          "手机页面局部浮出",
+          "结果卡浮出",
+          "手机结果放大",
+          "产品结果卡"
+        ],
+        "evidence_block": {
+          "key": "composite",
+          "fields": [
+            "cue",
+            "source",
+            "focus"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": true,
+          "cues": [
+            "页面定位",
+            "原卡放大",
+            "回看"
+          ]
+        },
+        "selection_needs_spoken": true
+      },
+      "reference": {
+        "title": "微信小店 · 人工终稿",
+        "master_seconds": [
+          21.36,
+          26.75
+        ],
+        "sources": [
+          {
+            "title": "微信小店 · 人工终稿",
+            "seconds": [
+              21.36,
+              26.75
+            ]
+          }
+        ]
+      },
+      "fixed": [
+        "先交代手机页面，再由真实页面抽出目标卡，周边压暗后回到原页。"
+      ],
+      "inputs": [
+        "本期真实口播、原素材与源入点、实际内容窗、关键词及时间、人物或界面关注区域"
+      ],
+      "adjust": [
+        "换题后校核素材位置和重音，按本期画面修改节拍与布局参数，先试渲再选用。"
+      ],
+      "boundaries": [
+        "定位结果出现帧，不露搜索历史和不相关弹层，不得重画或伪造结果。"
+      ],
+      "review": [
+        "定位结果出现帧，不露搜索历史和不相关弹层，不得重画或伪造结果。",
+        "把相邻两句和原镜一起复核。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/手机页面局部浮出",
+        "engine_relative_to_skill": "assets/motion/host-composite/render.py",
+        "preset": "phone-popout",
+        "delivery": "本机换参渲染。保留原片、参数与渲染源，内部特效修改后重渲。"
+      }
+    },
+    {
+      "id": "ui-spotlight",
+      "name": "功能入口聚光强调",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人指定开发并收录此类模板。试样尚未逐条选版，不视作长期审美偏好。",
+      "match": {
+        "tags": [
+          "功能入口聚光强调",
+          "功能指路",
+          "入口聚光",
+          "入口强调"
+        ],
+        "evidence_block": {
+          "key": "composite",
+          "fields": [
+            "cue",
+            "source",
+            "focus"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": true,
+          "cues": [
+            "页面全貌",
+            "入口提亮",
+            "用途出现"
+          ]
+        },
+        "selection_needs_spoken": true
+      },
+      "reference": {
+        "title": "微信小店 · 人工终稿",
+        "master_seconds": [
+          133.57,
+          135.21
+        ],
+        "sources": [
+          {
+            "title": "微信小店 · 人工终稿",
+            "seconds": [
+              133.57,
+              135.21
+            ]
+          }
+        ]
+      },
+      "fixed": [
+        "在真实页面定位入口，压暗周边，将目标图标抬起并写明用途。"
+      ],
+      "inputs": [
+        "本期真实口播、原素材与源入点、实际内容窗、关键词及时间、人物或界面关注区域"
+      ],
+      "adjust": [
+        "换题后校核素材位置和重音，按本期画面修改节拍与布局参数，先试渲再选用。"
+      ],
+      "boundaries": [
+        "指路不等于已办成。实测结果另外给真实脱敏结果页。"
+      ],
+      "review": [
+        "指路不等于已办成。实测结果另外给真实脱敏结果页。",
+        "把相邻两句和原镜一起复核。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/功能入口聚光强调",
+        "engine_relative_to_skill": "assets/motion/host-composite/render.py",
+        "preset": "ui-spotlight",
+        "delivery": "本机换参渲染。保留原片、参数与渲染源，内部特效修改后重渲。"
+      }
+    },
+    {
+      "id": "host-causal",
+      "name": "真人因果关系花字",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人指定开发并收录此类模板。试样尚未逐条选版，不视作长期审美偏好。",
+      "match": {
+        "tags": [
+          "真人因果关系花字",
+          "因果关系",
+          "因果花字",
+          "口播因果"
+        ],
+        "evidence_block": {
+          "key": "composite",
+          "fields": [
+            "cue",
+            "source",
+            "focus"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": true,
+          "cues": [
+            "原因",
+            "结果",
+            "第二层关系"
+          ]
+        },
+        "selection_needs_spoken": true
+      },
+      "reference": {
+        "title": "微信小店 · 人工终稿",
+        "master_seconds": [
+          97.86,
+          102.64
+        ],
+        "sources": [
+          {
+            "title": "微信小店 · 人工终稿",
+            "seconds": [
+              97.86,
+              102.64
+            ]
+          }
+        ]
+      },
+      "fixed": [
+        "保留数指解释，两句因果交棒，关键结果用手绘下划线接力。"
+      ],
+      "inputs": [
+        "本期真实口播、原素材与源入点、实际内容窗、关键词及时间、人物或界面关注区域"
+      ],
+      "adjust": [
+        "换题后校核素材位置和重音，按本期画面修改节拍与布局参数，先试渲再选用。"
+      ],
+      "boundaries": [
+        "因在前，果在后。第二句接住第一句落点，手指和普通字幕各有空间。"
+      ],
+      "review": [
+        "因在前，果在后。第二句接住第一句落点，手指和普通字幕各有空间。",
+        "把相邻两句和原镜一起复核。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/真人因果关系花字",
+        "engine_relative_to_skill": "assets/motion/host-composite/render.py",
+        "preset": "host-causal",
+        "delivery": "本机换参渲染。保留原片、参数与渲染源，内部特效修改后重渲。"
+      }
+    },
+    {
+      "id": "entry-summary",
+      "name": "多入口逐项汇总",
+      "version": "1.0.0",
+      "current": true,
+      "approval": "本人指定开发并收录此类模板。试样尚未逐条选版，不视作长期审美偏好。",
+      "match": {
+        "tags": [
+          "多入口逐项汇总",
+          "入口汇总",
+          "渠道归纳",
+          "多入口"
+        ],
+        "evidence_block": {
+          "key": "composite",
+          "fields": [
+            "cue",
+            "source",
+            "focus"
+          ],
+          "spoken_anchor": "cue",
+          "supports_original_footage": false,
+          "cues": [
+            "首项",
+            "末项",
+            "汇总"
+          ]
+        },
+        "selection_needs_spoken": true,
+        "context_match": {
+          "any": [
+            [
+              "分散|各自|多个",
+              "入口|渠道",
+              "统一|合并|收拢|归到|一个地方"
+            ]
+          ],
+          "reason": "入口汇聚后才能讲归一。",
+          "exclude": [
+            "(?:没有|没能|并未|不能|无法|并不|不再|还没|并没有|未能|无需|不想|不需要).{0,10}(统一|合并|归一|归到|收拢|集中|一个入口|一处|同一个|一个地方|入袋)",
+            "从一个入口.{0,16}(多个|分散|拆|变多)"
+          ]
+        }
+      },
+      "reference": {
+        "title": "微信小店 · 人工终稿",
+        "master_seconds": [
+          59.5,
+          64.29
+        ],
+        "sources": [
+          {
+            "title": "微信小店 · 人工终稿",
+            "seconds": [
+              59.5,
+              64.29
+            ]
+          }
+        ]
+      },
+      "fixed": [
+        "图标和入口按实录逐项呈现，最后出现概念词，回答这一串项目说明什么。"
+      ],
+      "inputs": [
+        "本期真实口播、原素材与源入点、实际内容窗、关键词及时间、人物或界面关注区域"
+      ],
+      "adjust": [
+        "换题后校核素材位置和重音，按本期画面修改节拍与布局参数，先试渲再选用。"
+      ],
+      "boundaries": [
+        "不提前出现结论，不把入口列举冒充路径实测。末项出现后需有回读时间。"
+      ],
+      "review": [
+        "不提前出现结论，不把入口列举冒充路径实测。末项出现后需有回读时间。",
+        "把相邻两句和原镜一起复核。"
+      ],
+      "source": {
+        "workspace_relative": "潘谈动效模板库/多入口逐项汇总",
+        "engine_relative_to_skill": "assets/motion/host-composite/render.py",
+        "preset": "entry-summary",
+        "delivery": "本机换参渲染。保留原片、参数与渲染源，内部特效修改后重渲。"
+      }
+    }
+  ]
+}

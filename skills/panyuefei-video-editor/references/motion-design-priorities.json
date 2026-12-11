@@ -1,0 +1,286 @@
+{
+  "format": "pantan.motion-design-plan.v1",
+  "status": "本批按作者要求送五项；正式库和逐项决定各自记录。",
+  "baseline": "three-object-reveal@1.0.0",
+  "baseline_case": "千问财务凭据示意",
+  "directions": [
+    {
+      "order": 1,
+      "name": "多份凭据归到同一笔业务",
+      "source_rank": 13,
+      "source_window_seconds": [
+        49.36,
+        54.2
+      ],
+      "motion": "保留起点，每次让一条关系抵达落点，最后拉开看关联。",
+      "inputs": "可核的对应关系、各字段、真实口播落点。",
+      "template_id": "four-records-one-deal"
+    },
+    {
+      "order": 2,
+      "name": "沿同一把尺回到关键时刻",
+      "source_rank": 45,
+      "source_window_seconds": [
+        42.56,
+        50.44
+      ],
+      "motion": "同一标尺承接不同状态，抵达要解释的日期时停住。",
+      "inputs": "日期或版本、各阶段状态、最后的原始记录。",
+      "template_id": "timeline-evidence-rewind"
+    },
+    {
+      "order": 3,
+      "name": "推近外壳，看内部怎样工作",
+      "source_rank": 63,
+      "source_window_seconds": [
+        77.04,
+        89.48
+      ],
+      "motion": "留一处外壳轮廓，近看剖面再退回来。",
+      "inputs": "外形和有据可查的内部结构、变化与解释原声。",
+      "template_id": "housing-cutaway"
+    },
+    {
+      "order": 4,
+      "name": "让改口和停顿出现在实景里",
+      "source_rank": 69,
+      "source_window_seconds": [
+        11.84,
+        27.2
+      ],
+      "motion": "新词随原话出现在人或屏旁，旧词退暗；到判断时收字。",
+      "inputs": "真实口述、逐短语起音、人脸和手的位置。",
+      "template_id": "spoken-phrase-staging"
+    },
+    {
+      "order": 5,
+      "name": "界面推进到口播提及的那一处",
+      "source_rank": 82,
+      "source_window_seconds": [
+        17.97,
+        27.9
+      ],
+      "motion": "先认全屏，信息随口播出现，再推到证据位置。",
+      "inputs": "本期真实录屏、目标区域、提及出处的时点。",
+      "template_id": "interface-focus-push"
+    },
+    {
+      "order": 6,
+      "name": "实拍动作接回应",
+      "motion": "同一条同期声串起手推门、门扇转动和人走进去三个动作。",
+      "template_id": "action-to-response",
+      "source_rank": 15,
+      "source_window_seconds": [
+        12,
+        31.4
+      ],
+      "inputs": "指尖或受力点、动作造成的实际结果和同一条原声。"
+    },
+    {
+      "order": 7,
+      "name": "三窗依次接力",
+      "template_id": "three-window-relay",
+      "source_rank": 22,
+      "source_window_seconds": [
+        103.5,
+        113.1
+      ],
+      "source_windows_seconds": [
+        [
+          103.5,
+          113.1
+        ]
+      ],
+      "inputs": "三支可辨的真实镜头、每一窗出现的理由及对应口播。",
+      "motion": "一声口播连续讲述，不同证据依次开窗，最后由最重要的现场动作接满画面。"
+    },
+    {
+      "order": 8,
+      "name": "中缝揭开实景",
+      "template_id": "center-seam-reveal",
+      "source_rank": 35,
+      "source_window_seconds": [
+        9.52,
+        14.72
+      ],
+      "source_windows_seconds": [
+        [
+          9.52,
+          14.72
+        ]
+      ],
+      "inputs": "有形状或含义呼应的章头、第一帧实景、真实动作或声画接点。",
+      "motion": "图形章头从中线打开，让下面的真实第一视角接住同一句话。"
+    },
+    {
+      "order": 9,
+      "name": "圈出远处主体",
+      "template_id": "distant-target-ring",
+      "source_rank": 50,
+      "source_window_seconds": [
+        3.2,
+        10.2
+      ],
+      "source_windows_seconds": [
+        [
+          3.2,
+          10.2
+        ]
+      ],
+      "inputs": "真实运动的远景、可识别的目标、场内固定参照与跟踪点。",
+      "motion": "实拍全景保留固定地标，用跟随目标的放大窗让观众找到远处那一点，再还回原有距离。"
+    },
+    {
+      "order": 10,
+      "name": "把旧片放回现场",
+      "template_id": "archive-in-set",
+      "source_rank": 18,
+      "source_window_seconds": [
+        35.6,
+        44.3
+      ],
+      "source_windows_seconds": [
+        [
+          35.6,
+          44.3
+        ]
+      ],
+      "inputs": "已有出处的往期视频、与题材有关的展示载体和嵌入画面的边界。",
+      "motion": "先看到活动影像，再拉开露出旧电视的边框，让观众读出这是一段往期素材。"
+    },
+    {
+      "order": 11,
+      "name": "原声首尾呼应",
+      "template_id": "location-sound-return",
+      "source_rank": 73,
+      "source_window_seconds": [
+        0,
+        5.5
+      ],
+      "source_windows_seconds": [
+        [
+          0,
+          5.5
+        ],
+        [
+          185.933333,
+          197.1
+        ]
+      ],
+      "inputs": "同源的标志性现场声音、发声时的真实画面，以及能支撑回环的上下文。",
+      "motion": "开头先听一声，后段在现场镜头里再听一次，看到当时谁发出了这声。"
+    }
+  ],
+  "live_action_backlog": [],
+  "external_references": [
+    "https://github.com/motiontemplates/295450",
+    "https://motiongit.com/@adunext/knowledge-explainer-mindmap",
+    "https://motiongit.com/@adunext/knowledge-explainer-isometric"
+  ],
+  "last_approved": {
+    "name": "实拍动作接回应",
+    "template_id": "action-to-response",
+    "source_rank": 15,
+    "source_window_seconds": [
+      12,
+      31.4
+    ],
+    "version": "1.0.0",
+    "review": "本人确认007至009全部收录"
+  },
+  "next_try": {
+    "name": "三窗依次接力",
+    "template_id": "three-window-relay",
+    "source_rank": 22,
+    "source_window_seconds": [
+      103.5,
+      113.1
+    ],
+    "review": "本批五项均可独立选版。"
+  },
+  "next_batch": [
+    {
+      "review_number": "010",
+      "id": "three-window-relay",
+      "title": "三窗依次接力",
+      "source_ranks": [
+        22
+      ],
+      "status": "待本人选择"
+    },
+    {
+      "review_number": "011",
+      "id": "center-seam-reveal",
+      "title": "中缝揭开实景",
+      "source_ranks": [
+        35
+      ],
+      "status": "待本人选择"
+    },
+    {
+      "review_number": "012",
+      "id": "distant-target-ring",
+      "title": "圈出远处主体",
+      "source_ranks": [
+        50
+      ],
+      "status": "待本人选择"
+    },
+    {
+      "review_number": "013",
+      "id": "archive-in-set",
+      "title": "把旧片放回现场",
+      "source_ranks": [
+        18
+      ],
+      "status": "待本人选择"
+    },
+    {
+      "review_number": "014",
+      "id": "location-sound-return",
+      "title": "原声首尾呼应",
+      "source_ranks": [
+        73
+      ],
+      "status": "待本人选择"
+    }
+  ],
+  "last_approved_batch": [
+    {
+      "id": "spoken-phrase-staging",
+      "review_number": "007",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "be49c82fa71bb2cf87abb5203cde482ec97e83cb7253d2b81ae1cf4d6fc6752b",
+      "selected_art": "口述散字",
+      "selected_sample_sha256": "a4d960b39c5b9b7904399d40b156774d4ea91a62e948fa8ca19507750c6d180c",
+      "selected_case_sha256": "bc7f744ab8ab820b39738f7833dded3c936a80bba28e08052d23dffa08375b06",
+      "user_response": "三个都收录"
+    },
+    {
+      "id": "interface-focus-push",
+      "review_number": "008",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "5265438681288ae0f3b7b2aa4e4347de66c826c9bfbe835d444b3dee137795d0",
+      "selected_art": "界面跟着口播走",
+      "selected_sample_sha256": "76cf344aaea00046176116cb02b1a575f53617fb51e1426f3ba8c1ec89377cf7",
+      "selected_case_sha256": "80016e10cc97a2b48a280456bf895f3779c4c59993c3074c8e7abe08e8e994e5",
+      "user_response": "三个都收录"
+    },
+    {
+      "id": "action-to-response",
+      "review_number": "009",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "7d917e954ac6439658b3646b1cabb1b4294cf8ddf50b8d0b45d57b6d6f06838a",
+      "selected_art": "实拍动作接回应",
+      "selected_sample_sha256": "11e9d36305e9c69e8b163bc9299da8de48452a37a8460bc81b0d99d1669f5965",
+      "selected_case_sha256": "a71e59c5c1a2f290bcd849c903c572050fe0248a59629ead76c6ae9e0028ad23",
+      "user_response": "三个都收录"
+    }
+  ]
+}

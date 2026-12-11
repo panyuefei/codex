@@ -1,0 +1,344 @@
+{
+  "format": "pantan.template-intake-snapshot.v1",
+  "pending": {
+    "id": "three-window-relay",
+    "title": "三窗依次接力",
+    "review_number": "010",
+    "revision": 1,
+    "review_token": "e39f57353ab66ae6c15292d3a15827dc9885faabdaa19a525069f939cae1747f",
+    "status": "待本人选择",
+    "source_ranks": [
+      22
+    ],
+    "source_window_seconds": [
+      103.5,
+      113.1
+    ],
+    "source_windows_seconds": [
+      [
+        103.5,
+        113.1
+      ]
+    ],
+    "sample_sha256": [
+      "5258b1e5567233089dddf480673195729d4939a5c4b4d060778cfd2a625b8435",
+      "478a4d06eda5f1fe0e0a02252c08861895eca75a360aae5d2ea4171923c6f888"
+    ],
+    "use_when": "一声口播连续讲述，不同证据依次开窗，最后由最重要的现场动作接满画面。",
+    "sample_roles": [
+      {
+        "name": "千问财务 · 翻文件和录数据",
+        "sample_sha256": "5258b1e5567233089dddf480673195729d4939a5c4b4d060778cfd2a625b8435",
+        "role": "换题试样"
+      },
+      {
+        "name": "长沙的分窗叙事",
+        "sample_sha256": "478a4d06eda5f1fe0e0a02252c08861895eca75a360aae5d2ea4171923c6f888",
+        "role": "终稿案例"
+      }
+    ]
+  },
+  "last_decision": {
+    "id": "motiongit-ai-office-kit",
+    "review_number": "021",
+    "action": "approved",
+    "approved_revision": 1,
+    "release_version": "1.0.0",
+    "review_token": "d55122916756ef1410a0e340fc01c74c9125909593971f69853a806181a29b71",
+    "selected_art": "科技办公类解说 · AI Office Explainer Kit",
+    "approval_scope": "指定的第三方原包版本",
+    "approved_package_identity_sha256": "7afd031256004eecb785b070c5e765e00019915a86bc5cae88d770a1e9947cae",
+    "upstream_package_sha256": "46a3ab9b8ce558aaf86297328110a6e907fd910570a5406070cb85806ba1cc77",
+    "user_response": "也收录进模版库"
+  },
+  "formal_library": "references/motion-library.json",
+  "pending_tickets": [
+    {
+      "id": "three-window-relay",
+      "title": "三窗依次接力",
+      "review_number": "010",
+      "revision": 1,
+      "review_token": "e39f57353ab66ae6c15292d3a15827dc9885faabdaa19a525069f939cae1747f",
+      "status": "待本人选择",
+      "source_ranks": [
+        22
+      ],
+      "source_window_seconds": [
+        103.5,
+        113.1
+      ],
+      "source_windows_seconds": [
+        [
+          103.5,
+          113.1
+        ]
+      ],
+      "sample_sha256": [
+        "5258b1e5567233089dddf480673195729d4939a5c4b4d060778cfd2a625b8435",
+        "478a4d06eda5f1fe0e0a02252c08861895eca75a360aae5d2ea4171923c6f888"
+      ],
+      "use_when": "一声口播连续讲述，不同证据依次开窗，最后由最重要的现场动作接满画面。",
+      "sample_roles": [
+        {
+          "name": "千问财务 · 翻文件和录数据",
+          "sample_sha256": "5258b1e5567233089dddf480673195729d4939a5c4b4d060778cfd2a625b8435",
+          "role": "换题试样"
+        },
+        {
+          "name": "长沙的分窗叙事",
+          "sample_sha256": "478a4d06eda5f1fe0e0a02252c08861895eca75a360aae5d2ea4171923c6f888",
+          "role": "终稿案例"
+        }
+      ]
+    },
+    {
+      "id": "center-seam-reveal",
+      "title": "中缝揭开实景",
+      "review_number": "011",
+      "revision": 1,
+      "review_token": "78def6f6bcaa5df77b807da9b9f029c274083822675fe38ce6cc37dd4e6ad96d",
+      "status": "待本人选择",
+      "source_ranks": [
+        35
+      ],
+      "source_window_seconds": [
+        9.52,
+        14.72
+      ],
+      "source_windows_seconds": [
+        [
+          9.52,
+          14.72
+        ]
+      ],
+      "sample_sha256": [
+        "9a6ccccd1855d71a880b51415f6d7be7a936f7bd67eca87c3f54465af3f6fad8",
+        "a0068e0a9c721d5cffdd23acaf14a47cea3276bec15e053d0a66b9e0e3e92885"
+      ],
+      "use_when": "图形章头从中线打开，让下面的真实第一视角接住同一句话。",
+      "sample_roles": [
+        {
+          "name": "王力宏温州彩排",
+          "sample_sha256": "9a6ccccd1855d71a880b51415f6d7be7a936f7bd67eca87c3f54465af3f6fad8",
+          "role": "换题试样"
+        },
+        {
+          "name": "插画接会场入口",
+          "sample_sha256": "a0068e0a9c721d5cffdd23acaf14a47cea3276bec15e053d0a66b9e0e3e92885",
+          "role": "终稿案例"
+        }
+      ]
+    },
+    {
+      "id": "distant-target-ring",
+      "title": "圈出远处主体",
+      "review_number": "012",
+      "revision": 1,
+      "review_token": "ed3e5c184eeb362d2a024888a5ccc12fbcdd9a4b3684a429aad849e2c912e454",
+      "status": "待本人选择",
+      "source_ranks": [
+        50
+      ],
+      "source_window_seconds": [
+        3.2,
+        10.2
+      ],
+      "source_windows_seconds": [
+        [
+          3.2,
+          10.2
+        ]
+      ],
+      "sample_sha256": [
+        "77905f6ca1ef5984b3e58edb239fe68eec7b07d783e994aaa7dee41111c59df9",
+        "d311b77c4c850682a2cf05b2b3c73b76475e46e1f99c9aa58c691637835f7557"
+      ],
+      "use_when": "实拍全景保留固定地标，用跟随目标的放大窗让观众找到远处那一点，再还回原有距离。",
+      "sample_roles": [
+        {
+          "name": "悉尼港对岸的帆顶",
+          "sample_sha256": "77905f6ca1ef5984b3e58edb239fe68eec7b07d783e994aaa7dee41111c59df9",
+          "role": "换题试样"
+        },
+        {
+          "name": "世界杯看台上的距离",
+          "sample_sha256": "d311b77c4c850682a2cf05b2b3c73b76475e46e1f99c9aa58c691637835f7557",
+          "role": "终稿案例"
+        }
+      ]
+    },
+    {
+      "id": "archive-in-set",
+      "title": "把旧片放回现场",
+      "review_number": "013",
+      "revision": 1,
+      "review_token": "4bad66b57ba9bf5d1dbdd2d999c300e6297f916587217f74b8b0c17a2c4c95e9",
+      "status": "待本人选择",
+      "source_ranks": [
+        18
+      ],
+      "source_window_seconds": [
+        35.6,
+        44.3
+      ],
+      "source_windows_seconds": [
+        [
+          35.6,
+          44.3
+        ]
+      ],
+      "sample_sha256": [
+        "764ade4fc893bca71787993a2362bcdba19277b38ff5d1210f4e31dc922a186c",
+        "230cf4adf01ebd254a4c2ae74c97e2e8d455b26575ee4997945c02745e7536c9"
+      ],
+      "use_when": "先看到活动影像，再拉开露出旧电视的边框，让观众读出这是一段往期素材。",
+      "sample_roles": [
+        {
+          "name": "往期机器人咖啡",
+          "sample_sha256": "764ade4fc893bca71787993a2362bcdba19277b38ff5d1210f4e31dc922a186c",
+          "role": "换题试样"
+        },
+        {
+          "name": "旧电视承接产品历史",
+          "sample_sha256": "230cf4adf01ebd254a4c2ae74c97e2e8d455b26575ee4997945c02745e7536c9",
+          "role": "终稿案例"
+        }
+      ]
+    },
+    {
+      "id": "location-sound-return",
+      "title": "原声首尾呼应",
+      "review_number": "014",
+      "revision": 1,
+      "review_token": "11b800b4a09812929fb154881deffa1223d581af586b7045d43dc0838f381f57",
+      "status": "待本人选择",
+      "source_ranks": [
+        73
+      ],
+      "source_window_seconds": [
+        0,
+        5.5
+      ],
+      "source_windows_seconds": [
+        [
+          0,
+          5.5
+        ],
+        [
+          185.933333,
+          197.1
+        ]
+      ],
+      "sample_sha256": [
+        "9080848b57f82a3c896da68babf4b3b0c3bd48c9df61719fd194e1df591de5bd",
+        "bb9d6949d4200263575944f549bed5c13aace89b05c10488030873db0974eaac"
+      ],
+      "use_when": "开头先听一声，后段在现场镜头里再听一次，看到当时谁发出了这声。",
+      "sample_roles": [
+        {
+          "name": "蓝山铁路的惊呼",
+          "sample_sha256": "9080848b57f82a3c896da68babf4b3b0c3bd48c9df61719fd194e1df591de5bd",
+          "role": "换题试样"
+        },
+        {
+          "name": "黑客松首尾的口号",
+          "sample_sha256": "bb9d6949d4200263575944f549bed5c13aace89b05c10488030873db0974eaac",
+          "role": "终稿案例"
+        }
+      ]
+    }
+  ],
+  "last_decisions": [
+    {
+      "id": "paper-perspective-number",
+      "review_number": "015",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "f7264df694e8a2f7a1a055390cdd676bd9c568fd847b4276be6e645bdae496bc",
+      "selected_art": "微信小店 407% 纸面透视 B 版",
+      "selected_sample_sha256": "bea2388345b38a995ca60cd32574f217ebccb96364f9dfed22970eb07525fa7b",
+      "comparison_sha256": "b6c9c0537b2bbc4fa2150d3401ac59a91334b22eace692bd0d61d6fb06503a61",
+      "user_response": "收录"
+    },
+    {
+      "id": "motiongit-tech-explainer",
+      "review_number": "016",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "354c8aeecb0b672c9634074fb86e291179bf4fd7e0da18960d77c7ed74bd01bd",
+      "selected_art": "酷炫科技风 · 口播讲解",
+      "approval_scope": "指定的第三方原包版本",
+      "approved_package_identity_sha256": "26b96ef2adf58b3249deaf387b5ba6fb6b5c234019932ed2fb1b0d12e1536b07",
+      "upstream_package_sha256": "6b1f110625be46745bb70c319732490e0dfe1376891c3c1661873243fec7f42a",
+      "user_response": "收录这个"
+    },
+    {
+      "id": "motiongit-card-table-shuffle",
+      "review_number": "017",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "7aae6edbdba25c8bfd10cf21f36f03e532ea2edd0ace5f5e6e9464a6a6418452",
+      "selected_art": "牌桌洗牌",
+      "approval_scope": "指定的第三方原包版本",
+      "approved_package_identity_sha256": "fd95fe5a6bfe5ba3b008b98d1d3b86431baa6b9af9d76677e06cfd95dc828b3f",
+      "upstream_package_sha256": "eebe89157bab9432f68106f828208f43c0c033969697d8fbd5694c871630f323",
+      "user_response": "根据之前更新模板库的做法，把这几个新的模板文件也给我收录进我的模板中心"
+    },
+    {
+      "id": "motiongit-news-desk",
+      "review_number": "018",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "e74a6592d71fc1f953f3350553d3a9586fd251b3dbbe5c3fe6b28bd5111a1613",
+      "selected_art": "快讯台",
+      "approval_scope": "指定的第三方原包版本",
+      "approved_package_identity_sha256": "8f074abbc4cb69f6f524530bbc933dc81a9b58e9ae98cd2d8720ada43d56cbf3",
+      "upstream_package_sha256": "b6ec3a4b3043dc900d788145cf5b43585e5f45691b17ec418b450a16e3af7de2",
+      "user_response": "根据之前更新模板库的做法，把这几个新的模板文件也给我收录进我的模板中心"
+    },
+    {
+      "id": "motiongit-cool-3d-intro",
+      "review_number": "019",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "cd12e3f2f9fd9e278855346e5d72d1674b28e82b9d297e66c3cbd8b9cecb319d",
+      "selected_art": "3D 口播开场",
+      "approval_scope": "指定的第三方原包版本",
+      "approved_package_identity_sha256": "9f183e5a66964aa7a0041bc1931a885439a26a9a2a72c25d23ed9934d3fe6a4c",
+      "upstream_package_sha256": "ee74cf324d3026da56d6a7deefbc93a905f5bddf1c05171dba8a2c8c37ca3c9f",
+      "user_response": "根据之前更新模板库的做法，把这几个新的模板文件也给我收录进我的模板中心"
+    },
+    {
+      "id": "motiongit-dark-console",
+      "review_number": "020",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "eb9d7eb51c2a0ff35ca8e50aa5d33e65f462674c64d0650acd12786b93f99211",
+      "selected_art": "科技控制台 · 口播讲解",
+      "approval_scope": "指定的第三方原包版本",
+      "approved_package_identity_sha256": "7a6f7bbb43152a25f85d5a50ea00a0832cb48ee7b5ffc258e776b2b7a5dfe8f0",
+      "upstream_package_sha256": "14d825d2078fdcb9a64c3131ee64b032d4fa61a5ea9ee74ce38675a4638ada9b",
+      "user_response": "根据之前更新模板库的做法，把这几个新的模板文件也给我收录进我的模板中心"
+    },
+    {
+      "id": "motiongit-ai-office-kit",
+      "review_number": "021",
+      "action": "approved",
+      "approved_revision": 1,
+      "release_version": "1.0.0",
+      "review_token": "d55122916756ef1410a0e340fc01c74c9125909593971f69853a806181a29b71",
+      "selected_art": "科技办公类解说 · AI Office Explainer Kit",
+      "approval_scope": "指定的第三方原包版本",
+      "approved_package_identity_sha256": "7afd031256004eecb785b070c5e765e00019915a86bc5cae88d770a1e9947cae",
+      "upstream_package_sha256": "46a3ab9b8ce558aaf86297328110a6e907fd910570a5406070cb85806ba1cc77",
+      "user_response": "也收录进模版库"
+    }
+  ],
+  "batch_capacity": 5
+}
