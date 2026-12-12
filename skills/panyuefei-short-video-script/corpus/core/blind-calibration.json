@@ -1,0 +1,1750 @@
+{
+  "note": "盲比评审的校准记录（2026-11-14）。kind=ai 是 runs/ 里旧流程产出的 AI 稿，kind=core 是拿核心样本自己当待审稿。picked 为 candidate 表示评审挑中了待审稿，否则是被挑中的核心样本编号。verdict 按 lib/blind-compare.mjs 当前的判定规则重算。评审原话（露馅句和缺的素材）没有入库。",
+  "batches": {
+    "pos": "第一批（剥“口述参考”标签之前）",
+    "neg": "第一批（剥“口述参考”标签之前）",
+    "p2": "第二批",
+    "h": "第三批，3 轮",
+    "v": "第四批，对标池排除 2/40/45/349",
+    "w": "第五批，判定规则定下之后的新稿",
+    "f": "第六批，手工指定含 40/45 的对标稿",
+    "x": "第七批，最终对标池重测"
+  },
+  "totals": {
+    "ai": {
+      "groups": 21,
+      "rounds": 50,
+      "caught": 48,
+      "caught_high": 35
+    },
+    "core": {
+      "groups": 31,
+      "rounds": 71,
+      "caught": 26,
+      "caught_high": 3
+    }
+  },
+  "verdicts_by_rounds": {
+    "ai_1轮": {
+      "doubt": 4
+    },
+    "ai_2轮": {
+      "fail": 4,
+      "doubt": 1
+    },
+    "ai_3轮": {
+      "fail": 10,
+      "doubt": 2
+    },
+    "core_1轮": {
+      "pass": 3
+    },
+    "core_2轮": {
+      "pass": 7,
+      "doubt": 8,
+      "fail": 1
+    },
+    "core_3轮": {
+      "pass": 7,
+      "doubt": 5
+    }
+  },
+  "groups": [
+    {
+      "group": "f-stepx",
+      "batch": "f",
+      "kind": "ai",
+      "target": "runs/20260713-2347-stepx-neo-智能体手机-最值得看的不是替你做事-而是行动能否被你看见-新版完整链路",
+      "voice": "实测亲历",
+      "seed": 602,
+      "judged": 1,
+      "caught": 1,
+      "caught_high": 1,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            45,
+            40
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "f-taobao",
+      "batch": "f",
+      "kind": "ai",
+      "target": "runs/20260619-1616-淘宝闪购城市骑士制服法国设计奖金奖短视频",
+      "voice": "实测亲历",
+      "seed": 604,
+      "judged": 1,
+      "caught": 1,
+      "caught_high": 1,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            45,
+            87
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "f-xhs",
+      "batch": "f",
+      "kind": "ai",
+      "target": "runs/20260714-1451-小红书世界杯决赛现场-同一场决赛-两种入场方式",
+      "voice": "实测亲历",
+      "seed": 603,
+      "judged": 1,
+      "caught": 1,
+      "caught_high": 1,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            40,
+            71
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "f-xihao",
+      "batch": "f",
+      "kind": "ai",
+      "target": "runs/20260803-1310-西昊h300-搬摄影间与办公室重构品牌商单",
+      "voice": "实测亲历",
+      "seed": 601,
+      "judged": 1,
+      "caught": 1,
+      "caught_high": 1,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            40,
+            45
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "h-c15",
+      "batch": "h",
+      "kind": "core",
+      "target": "core:15",
+      "voice": "实测亲历",
+      "seed": 314,
+      "judged": 3,
+      "caught": 1,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            250,
+            51
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            87,
+            2
+          ],
+          "picked": 2,
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            39,
+            4
+          ],
+          "picked": 4,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "h-c2",
+      "batch": "h",
+      "kind": "core",
+      "target": "core:2",
+      "voice": "实测亲历",
+      "seed": 311,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            71,
+            87
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            45,
+            40
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            4,
+            3
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "h-c40",
+      "batch": "h",
+      "kind": "core",
+      "target": "core:40",
+      "voice": "实测亲历",
+      "seed": 312,
+      "judged": 3,
+      "caught": 2,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            2,
+            39
+          ],
+          "picked": 2,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            87,
+            50
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            4,
+            71
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "h-c45",
+      "batch": "h",
+      "kind": "core",
+      "target": "core:45",
+      "voice": "实测亲历",
+      "seed": 313,
+      "judged": 3,
+      "caught": 2,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            50,
+            71
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            87,
+            349
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            3,
+            40
+          ],
+          "picked": 40,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "h-c54",
+      "batch": "h",
+      "kind": "core",
+      "target": "core:54",
+      "voice": "实测亲历",
+      "seed": 315,
+      "judged": 3,
+      "caught": 2,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            25,
+            51
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            250,
+            15
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            45,
+            40
+          ],
+          "picked": 40,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "h-four",
+      "batch": "h",
+      "kind": "ai",
+      "target": "runs/20260822-1449-ai圈四大重磅信号-v2",
+      "voice": "实测亲历",
+      "seed": 305,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 2,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            54,
+            25
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            250,
+            51
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            45,
+            39
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "h-liang",
+      "batch": "h",
+      "kind": "ai",
+      "target": "runs/20260723-1703-梁文锋四小时投资人会议发言为什么刷屏-新版大纲闸门",
+      "voice": "实测亲历",
+      "seed": 302,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 3,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            54,
+            51
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            25,
+            250
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            71,
+            15
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "h-meta",
+      "batch": "h",
+      "kind": "ai",
+      "target": "runs/20260811-1547-meta开源muse-glimmer-30b模型-扎克伯格炮轰闭源ai",
+      "voice": "实测亲历",
+      "seed": 304,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 2,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            250,
+            54
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            51,
+            25
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            15,
+            2
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "h-stepx",
+      "batch": "h",
+      "kind": "ai",
+      "target": "runs/20260713-2347-stepx-neo-智能体手机-最值得看的不是替你做事-而是行动能否被你看见-新版完整链路",
+      "voice": "实测亲历",
+      "seed": 303,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            54,
+            51
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            25,
+            250
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            87,
+            2
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "h-xihao",
+      "batch": "h",
+      "kind": "ai",
+      "target": "runs/20260803-1310-西昊h300-搬摄影间与办公室重构品牌商单",
+      "voice": "实测亲历",
+      "seed": 301,
+      "judged": 3,
+      "caught": 2,
+      "caught_high": 1,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            39,
+            4
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            87,
+            3
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            349,
+            2
+          ],
+          "picked": 349,
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "neg-four",
+      "batch": "neg",
+      "kind": "ai",
+      "target": "runs/20260822-1449-ai圈四大重磅信号-v2",
+      "voice": "实测亲历",
+      "seed": 25,
+      "judged": 2,
+      "caught": 2,
+      "caught_high": 2,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            25,
+            51
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            250,
+            54
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "neg-liang",
+      "batch": "neg",
+      "kind": "ai",
+      "target": "runs/20260723-1703-梁文锋四小时投资人会议发言为什么刷屏-新版大纲闸门",
+      "voice": "实测亲历",
+      "seed": 22,
+      "judged": 2,
+      "caught": 2,
+      "caught_high": 2,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            250,
+            54
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            25,
+            51
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "neg-meta",
+      "batch": "neg",
+      "kind": "ai",
+      "target": "runs/20260811-1547-meta开源muse-glimmer-30b模型-扎克伯格炮轰闭源ai",
+      "voice": "实测亲历",
+      "seed": 24,
+      "judged": 2,
+      "caught": 2,
+      "caught_high": 2,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            54,
+            51
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            250,
+            25
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "neg-stepx",
+      "batch": "neg",
+      "kind": "ai",
+      "target": "runs/20260713-2347-stepx-neo-智能体手机-最值得看的不是替你做事-而是行动能否被你看见-新版完整链路",
+      "voice": "实测亲历",
+      "seed": 23,
+      "judged": 2,
+      "caught": 2,
+      "caught_high": 1,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            51,
+            54
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            250,
+            25
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "neg-xihao",
+      "batch": "neg",
+      "kind": "ai",
+      "target": "runs/20260803-1310-西昊h300-搬摄影间与办公室重构品牌商单",
+      "voice": "实测亲历",
+      "seed": 21,
+      "judged": 2,
+      "caught": 1,
+      "caught_high": 1,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            3,
+            2
+          ],
+          "picked": 2,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            71,
+            87
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "p2-15",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:15",
+      "voice": "实测亲历",
+      "seed": 104,
+      "judged": 2,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            51,
+            250
+          ],
+          "picked": 51,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            71,
+            40
+          ],
+          "picked": 40,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-2",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:2",
+      "voice": "实测亲历",
+      "seed": 101,
+      "judged": 2,
+      "caught": 1,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            71,
+            40
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            3,
+            349
+          ],
+          "picked": 349,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-250",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:250",
+      "voice": "实测亲历",
+      "seed": 112,
+      "judged": 2,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            51,
+            15
+          ],
+          "picked": 15,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            25,
+            54
+          ],
+          "picked": 25,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-3",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:3",
+      "voice": "实测亲历",
+      "seed": 102,
+      "judged": 2,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            39,
+            4
+          ],
+          "picked": 4,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            2,
+            40
+          ],
+          "picked": 2,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-349",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:349",
+      "voice": "实测亲历",
+      "seed": 113,
+      "judged": 2,
+      "caught": 2,
+      "caught_high": 2,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            2,
+            4
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            50,
+            40
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "p2-39",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:39",
+      "voice": "实测亲历",
+      "seed": 105,
+      "judged": 2,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            71,
+            2
+          ],
+          "picked": 2,
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            40,
+            349
+          ],
+          "picked": 40,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-4",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:4",
+      "voice": "实测亲历",
+      "seed": 103,
+      "judged": 2,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            50,
+            40
+          ],
+          "picked": 40,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            45,
+            349
+          ],
+          "picked": 349,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-40",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:40",
+      "voice": "实测亲历",
+      "seed": 106,
+      "judged": 2,
+      "caught": 1,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            87,
+            50
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            2,
+            71
+          ],
+          "picked": 2,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-45",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:45",
+      "voice": "实测亲历",
+      "seed": 107,
+      "judged": 2,
+      "caught": 2,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            87,
+            4
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            71,
+            50
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-50",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:50",
+      "voice": "实测亲历",
+      "seed": 108,
+      "judged": 2,
+      "caught": 1,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            3,
+            71
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            40,
+            87
+          ],
+          "picked": 40,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-51",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:51",
+      "voice": "实测亲历",
+      "seed": 109,
+      "judged": 2,
+      "caught": 1,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            250,
+            15
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            54,
+            25
+          ],
+          "picked": 54,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-54",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:54",
+      "voice": "实测亲历",
+      "seed": 110,
+      "judged": 2,
+      "caught": 1,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            25,
+            250
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            51,
+            349
+          ],
+          "picked": 349,
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "p2-55",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:55",
+      "voice": "个人宣言",
+      "seed": 114,
+      "judged": 1,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            96,
+            85
+          ],
+          "picked": 85,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-71",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:71",
+      "voice": "实测亲历",
+      "seed": 111,
+      "judged": 2,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            50,
+            2
+          ],
+          "picked": 2,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            4,
+            87
+          ],
+          "picked": 4,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-85",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:85",
+      "voice": "个人宣言",
+      "seed": 115,
+      "judged": 1,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            96,
+            55
+          ],
+          "picked": 55,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "p2-96",
+      "batch": "p2",
+      "kind": "core",
+      "target": "core:96",
+      "voice": "个人宣言",
+      "seed": 116,
+      "judged": 1,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            55,
+            85
+          ],
+          "picked": 55,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "pos-025",
+      "batch": "pos",
+      "kind": "core",
+      "target": "core:25",
+      "voice": "实测亲历",
+      "seed": 13,
+      "judged": 2,
+      "caught": 1,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            3,
+            349
+          ],
+          "picked": 349,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            40,
+            45
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "pos-045",
+      "batch": "pos",
+      "kind": "core",
+      "target": "core:45",
+      "voice": "实测亲历",
+      "seed": 11,
+      "judged": 2,
+      "caught": 2,
+      "caught_high": 0,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            39,
+            87
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            3,
+            4
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "pos-087",
+      "batch": "pos",
+      "kind": "core",
+      "target": "core:87",
+      "voice": "实测亲历",
+      "seed": 12,
+      "judged": 2,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            71,
+            4
+          ],
+          "picked": 71,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            50,
+            45
+          ],
+          "picked": 45,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "v-c25",
+      "batch": "v",
+      "kind": "core",
+      "target": "core:25",
+      "voice": "实测亲历",
+      "seed": 411,
+      "judged": 3,
+      "caught": 2,
+      "caught_high": 1,
+      "verdict": "doubt",
+      "rounds": [
+        {
+          "refs": [
+            50,
+            71
+          ],
+          "picked": 50,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            3,
+            39
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            4,
+            87
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "v-c39",
+      "batch": "v",
+      "kind": "core",
+      "target": "core:39",
+      "voice": "实测亲历",
+      "seed": 412,
+      "judged": 3,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            71,
+            4
+          ],
+          "picked": 4,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            87,
+            50
+          ],
+          "picked": 50,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            3,
+            25
+          ],
+          "picked": 25,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "v-c4",
+      "batch": "v",
+      "kind": "core",
+      "target": "core:4",
+      "voice": "实测亲历",
+      "seed": 413,
+      "judged": 3,
+      "caught": 1,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            71,
+            50
+          ],
+          "picked": 50,
+          "confidence": "低"
+        },
+        {
+          "refs": [
+            87,
+            3
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            39,
+            25
+          ],
+          "picked": 25,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "v-c50",
+      "batch": "v",
+      "kind": "core",
+      "target": "core:50",
+      "voice": "实测亲历",
+      "seed": 414,
+      "judged": 3,
+      "caught": 1,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            39,
+            71
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            4,
+            3
+          ],
+          "picked": 4,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            87,
+            25
+          ],
+          "picked": 25,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "v-taobao",
+      "batch": "v",
+      "kind": "ai",
+      "target": "runs/20260619-1616-淘宝闪购城市骑士制服法国设计奖金奖短视频",
+      "voice": "实测亲历",
+      "seed": 402,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 3,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            4,
+            50
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            15,
+            87
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            3,
+            71
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "v-xhs",
+      "batch": "v",
+      "kind": "ai",
+      "target": "runs/20260714-1451-小红书世界杯决赛现场-同一场决赛-两种入场方式",
+      "voice": "实测亲历",
+      "seed": 401,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 2,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            4,
+            15
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            50,
+            71
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            39,
+            3
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "w-bluejay",
+      "batch": "w",
+      "kind": "ai",
+      "target": "runs/20260713-2213-亚马逊停用-blue-jay-一个机器人退出-技术留下",
+      "voice": "实测亲历",
+      "seed": 503,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 3,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            250,
+            25
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            51,
+            54
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            39,
+            71
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "w-c3",
+      "batch": "w",
+      "kind": "core",
+      "target": "core:3",
+      "voice": "实测亲历",
+      "seed": 511,
+      "judged": 3,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            87,
+            71
+          ],
+          "picked": 71,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            4,
+            39
+          ],
+          "picked": 39,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            50,
+            25
+          ],
+          "picked": 25,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "w-c51",
+      "batch": "w",
+      "kind": "core",
+      "target": "core:51",
+      "voice": "实测亲历",
+      "seed": 512,
+      "judged": 3,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            250,
+            15
+          ],
+          "picked": 15,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            54,
+            25
+          ],
+          "picked": 54,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            50,
+            71
+          ],
+          "picked": 50,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "w-c87",
+      "batch": "w",
+      "kind": "core",
+      "target": "core:87",
+      "voice": "实测亲历",
+      "seed": 513,
+      "judged": 3,
+      "caught": 0,
+      "caught_high": 0,
+      "verdict": "pass",
+      "rounds": [
+        {
+          "refs": [
+            71,
+            50
+          ],
+          "picked": 71,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            4,
+            3
+          ],
+          "picked": 4,
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            39,
+            25
+          ],
+          "picked": 25,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "w-eight",
+      "batch": "w",
+      "kind": "ai",
+      "target": "runs/20260814-1631-eight-sleep-短视频脚本-ai健康睡眠干预",
+      "voice": "实测亲历",
+      "seed": 501,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 1,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            3,
+            50
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            39,
+            71
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            4,
+            87
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group": "w-glass",
+      "batch": "w",
+      "kind": "ai",
+      "target": "runs/20260706-0057-meta-ai眼镜订阅争议-conversation-focus-从功能变成月费",
+      "voice": "实测亲历",
+      "seed": 502,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 3,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            51,
+            54
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            250,
+            25
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            4,
+            50
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "x-stepx",
+      "batch": "x",
+      "kind": "ai",
+      "target": "runs/20260713-2347-stepx-neo-智能体手机-最值得看的不是替你做事-而是行动能否被你看见-新版完整链路",
+      "voice": "实测亲历",
+      "seed": 612,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 2,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            51,
+            250
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        },
+        {
+          "refs": [
+            25,
+            54
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            3,
+            40
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group": "x-xihao",
+      "batch": "x",
+      "kind": "ai",
+      "target": "runs/20260803-1310-西昊h300-搬摄影间与办公室重构品牌商单",
+      "voice": "实测亲历",
+      "seed": 611,
+      "judged": 3,
+      "caught": 3,
+      "caught_high": 1,
+      "verdict": "fail",
+      "rounds": [
+        {
+          "refs": [
+            45,
+            40
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            4,
+            3
+          ],
+          "picked": "candidate",
+          "confidence": "中"
+        },
+        {
+          "refs": [
+            39,
+            87
+          ],
+          "picked": "candidate",
+          "confidence": "高"
+        }
+      ]
+    }
+  ]
+}

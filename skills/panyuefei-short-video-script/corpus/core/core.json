@@ -1,0 +1,432 @@
+{
+  "confirmed_by": "潘越飞",
+  "confirmed_at": "2026-11-13",
+  "note": "老潘亲自圈定的核心样本：风格定位、对标标准、训练语料都以这 20 篇为准；其他定稿弱化看待。字数、画面条数等数字不在这里存，统一由 bin/fingerprint.mjs --rebuild 现算到 fingerprint.json。337 是演讲稿，stats=false，只参考口吻。050/085/096/337/349 在正文前加了一行“正文：”标记，用来把裸标题和排期头部排除出口播，原文一字未改。 voice 是三种嗓音的归类（实测亲历、个人宣言、热点爆发；337 标为演讲），老潘 2026-11-14 确认，盲比选对标稿时用。 blind_ref 为 false 的 2 篇（2、349）不当盲比的对标稿：2026-11-14 的 121 轮校准里，AI 稿在场的轮次只有这两篇被评审挑出来顶替过 AI 稿，放进对标稿会替待审稿挡枪。它们仍是核心样本，只是盲比不拿它们当尺子。",
+  "seqs": [
+    2,
+    3,
+    4,
+    15,
+    25,
+    39,
+    40,
+    45,
+    50,
+    51,
+    54,
+    55,
+    71,
+    85,
+    87,
+    96,
+    250,
+    310,
+    337,
+    349
+  ],
+  "items": [
+    {
+      "seq": 2,
+      "title": "千问办公2.0_场景实测脚本_十稿_新闻稿对齐版.docx",
+      "subject": "千问办公2.0",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "blind_ref": false,
+      "voice_label": "本人口语",
+      "source": "local_docx",
+      "path": "定稿/002_千问办公2.0_场景实测脚本_十稿_新闻稿对齐版.txt",
+      "formats": [
+        "paren",
+        "bracket"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": {
+        "ins": 0,
+        "dele": 0,
+        "comments": 16,
+        "tables": 0
+      },
+      "stats": true
+    },
+    {
+      "seq": 3,
+      "title": "标题.docx",
+      "subject": "Buddy One",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "local_docx",
+      "path": "定稿/003_标题.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": {
+        "ins": 0,
+        "dele": 0,
+        "comments": 0,
+        "tables": 0
+      },
+      "stats": true
+    },
+    {
+      "seq": 4,
+      "title": "雷鸟眼镜io&潘越飞.docx",
+      "subject": "雷鸟iO AI眼镜",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "voice_label": "混合",
+      "source": "local_docx",
+      "path": "短视频脚本定稿/004_雷鸟眼镜io&潘越飞.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": {
+        "ins": 0,
+        "dele": 0,
+        "comments": 0,
+        "tables": 0
+      },
+      "stats": true
+    },
+    {
+      "seq": 15,
+      "title": "阿福体脂秤_×_潘越飞_v1(1).docx",
+      "subject": "蚂蚁阿福体脂秤",
+      "form": "个人经历与观点",
+      "commercial": true,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/015_阿福体脂秤_×_潘越飞_v1(1).ima.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "text_from": "seq 80（同一条的完整版；seq 15 在 ima 里丢字）",
+      "stats": true
+    },
+    {
+      "seq": 25,
+      "title": "我花了将近两万块钱.docx",
+      "subject": "智能床套",
+      "form": "产品实测",
+      "commercial": false,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/025_我花了将近两万块钱.ima.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "stats": true
+    },
+    {
+      "seq": 39,
+      "title": "副本Accio_×_潘越飞_V1.docx",
+      "subject": "Accio建站",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/039_副本Accio_×_潘越飞_V1.ima.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "stats": true
+    },
+    {
+      "seq": 40,
+      "title": "rokid 魔戒&潘越飞.docx",
+      "subject": "Rokid魔戒",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/040_rokid_魔戒&潘越飞.ima.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "stats": true
+    },
+    {
+      "seq": 45,
+      "title": "秒哒9.16｜潘越飞-脚本 V2.docx",
+      "subject": "百度秒哒",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/045_秒哒9.16｜潘越飞-脚本_V2.ima.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "text_from": "金山文档《秒哒房东&潘越飞 v1.docx》 file_id eKyquTiPh1MmfMHeSy8Qxxhd3mPoJH1Wb（ima 版本缺辽丝锦案例和结尾）",
+      "stats": true
+    },
+    {
+      "seq": 50,
+      "title": "明牌王炸！Rokid 彩屏眼镜.docx",
+      "subject": "Rokid彩屏眼镜",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/050_明牌王炸！Rokid_彩屏眼镜.ima.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "stats": true
+    },
+    {
+      "seq": 51,
+      "title": "AI课.docx",
+      "subject": "给儿子做AI课",
+      "form": "个人经历与观点",
+      "commercial": false,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/051_AI课.ima.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "stats": true
+    },
+    {
+      "seq": 54,
+      "title": "这是现场实拍 OpenAI 纽约办公点所在楼宇外景.docx",
+      "subject": "OpenAI与纽约",
+      "form": "探访行走",
+      "commercial": false,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/054_这是现场实拍_OpenAI_纽约办公点所在楼宇外景.ima.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "stats": true
+    },
+    {
+      "seq": 55,
+      "title": "百万粉丝.docx",
+      "subject": "破百万与个人IP",
+      "form": "个人经历与观点",
+      "commercial": false,
+      "voice": "个人宣言",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/055_百万粉丝.ima.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "stats": true
+    },
+    {
+      "seq": 71,
+      "title": "我的键盘长出大脑了&潘越飞v1(2).docx",
+      "subject": "微信输入法",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "local_docx",
+      "path": "短视频脚本定稿/071_我的键盘长出大脑了&潘越飞v1(2).txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": {
+        "ins": 0,
+        "dele": 0,
+        "comments": 0,
+        "tables": 0
+      },
+      "stats": true
+    },
+    {
+      "seq": 85,
+      "title": "我终于用短视频.docx",
+      "subject": "短视频转型自述",
+      "form": "个人经历与观点",
+      "commercial": false,
+      "voice": "个人宣言",
+      "voice_label": "混合",
+      "source": "local_docx",
+      "path": "短视频脚本定稿/085_我终于用短视频.txt",
+      "formats": [
+        "paren",
+        "bracket"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": {
+        "ins": 0,
+        "dele": 0,
+        "comments": 0,
+        "tables": 0
+      },
+      "stats": true
+    },
+    {
+      "seq": 87,
+      "title": "qclaw 潘越飞.docx",
+      "subject": "qclaw量化交易",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "local_docx",
+      "path": "短视频脚本定稿/087_qclaw_潘越飞.txt",
+      "formats": [
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": {
+        "ins": 0,
+        "dele": 0,
+        "comments": 0,
+        "tables": 0
+      },
+      "stats": true
+    },
+    {
+      "seq": 96,
+      "title": "我杀死了锌财经.docx",
+      "subject": "关停锌财经",
+      "form": "个人经历与观点",
+      "commercial": false,
+      "voice": "个人宣言",
+      "voice_label": "本人口语",
+      "source": "local_docx",
+      "path": "短视频脚本定稿/096_我杀死了锌财经.txt",
+      "formats": [],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": {
+        "ins": 0,
+        "dele": 0,
+        "comments": 0,
+        "tables": 0
+      },
+      "stats": true
+    },
+    {
+      "seq": 250,
+      "title": "一个人去美国(1).docx",
+      "subject": "AI硬件闯美国",
+      "form": "个人经历与观点",
+      "commercial": false,
+      "voice": "实测亲历",
+      "voice_label": "本人口语",
+      "source": "local_docx",
+      "path": "短视频脚本定稿/250_一个人去美国(1).txt",
+      "formats": [
+        "paren",
+        "hparen"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": {
+        "ins": 0,
+        "dele": 0,
+        "comments": 0,
+        "tables": 0
+      },
+      "stats": true
+    },
+    {
+      "seq": 310,
+      "title": "哪吒中国电影.docx",
+      "subject": "哪吒2",
+      "form": "热点评论",
+      "commercial": false,
+      "voice": "热点爆发",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/310_哪吒中国电影.ima.txt",
+      "formats": [],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "stats": true
+    },
+    {
+      "seq": 337,
+      "title": "杭高分享.docx",
+      "subject": "杭高职场分享",
+      "form": "个人经历与观点",
+      "commercial": false,
+      "voice": "演讲",
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/337_杭高分享.ima.txt",
+      "formats": [],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "note": "演讲稿，不是短视频脚本；只参考口吻，不参与字数和结构统计",
+      "stats": false
+    },
+    {
+      "seq": 349,
+      "title": "【WorkBuddy】-潘越飞-脚本审核.docx",
+      "subject": "WorkBuddy",
+      "form": "产品实测",
+      "commercial": true,
+      "voice": "实测亲历",
+      "blind_ref": false,
+      "voice_label": "本人口语",
+      "source": "ima_fetch",
+      "path": "短视频脚本定稿/349_【WorkBuddy】-潘越飞-脚本审核.ima.txt",
+      "formats": [
+        "table",
+        "paren"
+      ],
+      "dup_of": null,
+      "broken": 0,
+      "revisions": null,
+      "stats": true
+    }
+  ]
+}

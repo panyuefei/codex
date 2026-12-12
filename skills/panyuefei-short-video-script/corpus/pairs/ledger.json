@@ -1,0 +1,238 @@
+{
+  "candidates": [
+    {
+      "id": "cand-001",
+      "label": "AI 稿爱写感受升华句（'我理解了…'式感受句、'这可能只是一个开始'式展望、金句收尾），定稿删或退回",
+      "type": "文风",
+      "created_at": "2026-11-14T09:25:13.109Z",
+      "evidence": [
+        {
+          "pair": "pair-001",
+          "editor": "客户",
+          "date": "2026-11-14",
+          "what": "AI 稿爱写感受升华句（'我理解了…'式感受句、'这可能只是一个开始'式展望、金句收尾），定稿删或退回",
+          "draft_quote": "",
+          "final_quote": ""
+        },
+        {
+          "pair": "pair-003",
+          "editor": "老潘",
+          "date": "2026-11-14",
+          "what": "AI 稿爱写感受升华句（'我理解了…'式感受句、'这可能只是一个开始'式展望、金句收尾），定稿删或退回",
+          "draft_quote": "",
+          "final_quote": ""
+        },
+        {
+          "pair": "pair-004",
+          "editor": "老潘",
+          "date": "2026-11-14",
+          "what": "AI 稿爱写感受升华句（'我理解了…'式感受句、'这可能只是一个开始'式展望、金句收尾），定稿删或退回",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "2026-11-14 在 20 篇核心样本上数过：'我理解了…'2 处（025'我现在完全理解这种感觉'——前面挂着睡眠数据下降、住酒店不习惯的具体锚点；051'这就是我理解的AI教育'——定义句带内容）；'（这）只是一个开始'0 处；'最后说一句/最后想说'1 处（250，后面接英语教育的具体事实）；'顺便'0 处。结论：空泛感受句和'最后说一句我的感受吧'式打招呼收尾在核心样本里没有；感受和展望只在挂了具体事实锚点时保留（025 定稿删掉了打招呼框架、留下了感受本身）。",
+      "retired_at": "",
+      "retired_reason": ""
+    },
+    {
+      "id": "cand-002",
+      "label": "客户把书面语改口播（'回款到了哪个主体'→'进了哪家公司的账'）",
+      "type": "客户要求",
+      "created_at": "2026-11-14T09:25:13.225Z",
+      "evidence": [
+        {
+          "pair": "pair-001",
+          "editor": "客户",
+          "date": "2026-11-14",
+          "what": "客户把书面语改口播（'回款到了哪个主体'→'进了哪家公司的账'）",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "2026-11-14 在 20 篇核心样本上数过：幕标题/段落标签/旁注（第X幕、①–⑩、S1、即时解读、'开场｜'、独立时间码行）0 行；时间码只出现在画面备注里（002 的'【实测回填：归档真实结果】'是画面备注，不算）。结论：口播正文不写结构标签，成立。",
+      "retired_at": "",
+      "retired_reason": ""
+    },
+    {
+      "id": "cand-003",
+      "label": "客户砍掉和主线无关的开场（蒙太奇四段、玩偶道具、前15秒拖慢）",
+      "type": "客户要求",
+      "created_at": "2026-11-14T09:25:13.341Z",
+      "evidence": [
+        {
+          "pair": "pair-001",
+          "editor": "客户",
+          "date": "2026-11-14",
+          "what": "客户砍掉和主线无关的开场（蒙太奇四段、玩偶道具、前15秒拖慢）",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "",
+      "retired_at": "",
+      "retired_reason": ""
+    },
+    {
+      "id": "cand-004",
+      "label": "AI 把糙口语修顺成漂亮句子，定稿退回糙版（'我一开口就中二了'→'聊的很不专业很粗糙很中二'）",
+      "type": "文风",
+      "created_at": "2026-11-14T09:25:13.455Z",
+      "evidence": [
+        {
+          "pair": "pair-002",
+          "editor": "混合",
+          "date": "2026-11-14",
+          "what": "AI 把糙口语修顺成漂亮句子，定稿退回糙版（'我一开口就中二了'→'聊的很不专业很粗糙很中二'）",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "",
+      "retired_at": "",
+      "retired_reason": ""
+    },
+    {
+      "id": "cand-005",
+      "label": "商业口径词'免费'定稿删（'跨应用检索免费'→'跨应用检索'）",
+      "type": "事实口径",
+      "created_at": "2026-11-14T09:25:13.578Z",
+      "evidence": [
+        {
+          "pair": "pair-002",
+          "editor": "混合",
+          "date": "2026-11-14",
+          "what": "商业口径词'免费'定稿删（'跨应用检索免费'→'跨应用检索'）",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "",
+      "retired_at": "",
+      "retired_reason": ""
+    },
+    {
+      "id": "cand-006",
+      "label": "AI 稿写幕标题/段落标签/旁注，定稿全删",
+      "type": "文风",
+      "created_at": "2026-11-14T09:25:13.819Z",
+      "evidence": [
+        {
+          "pair": "pair-003",
+          "editor": "老潘",
+          "date": "2026-11-14",
+          "what": "AI 稿写幕标题/段落标签/旁注，定稿全删",
+          "draft_quote": "",
+          "final_quote": ""
+        },
+        {
+          "pair": "pair-004",
+          "editor": "老潘",
+          "date": "2026-11-14",
+          "what": "AI 稿写幕标题/段落标签/旁注，定稿全删",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "",
+      "retired_at": "",
+      "retired_reason": ""
+    },
+    {
+      "id": "cand-007",
+      "label": "AI 用头衔专家背书段落（Huberman/Walker 引语），定稿换成当事人英文原话和博主拆机",
+      "type": "文风",
+      "created_at": "2026-11-14T09:25:13.929Z",
+      "evidence": [
+        {
+          "pair": "pair-003",
+          "editor": "老潘",
+          "date": "2026-11-14",
+          "what": "AI 用头衔专家背书段落（Huberman/Walker 引语），定稿换成当事人英文原话和博主拆机",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "",
+      "retired_at": "",
+      "retired_reason": ""
+    },
+    {
+      "id": "cand-008",
+      "label": "AI 稿缺亲历细节，老潘补安装过程、家人反应、左右分区控温",
+      "type": "文风",
+      "created_at": "2026-11-14T09:25:14.045Z",
+      "evidence": [
+        {
+          "pair": "pair-003",
+          "editor": "老潘",
+          "date": "2026-11-14",
+          "what": "AI 稿缺亲历细节，老潘补安装过程、家人反应、左右分区控温",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "",
+      "retired_at": "",
+      "retired_reason": ""
+    },
+    {
+      "id": "cand-009",
+      "label": "AI 自造'翻译一下：'解说句和黑话金句（偷家/泳道/出考卷），老潘没采纳",
+      "type": "文风",
+      "created_at": "2026-11-14T09:25:14.451Z",
+      "evidence": [
+        {
+          "pair": "pair-004",
+          "editor": "老潘",
+          "date": "2026-11-14",
+          "what": "AI 自造'翻译一下：'解说句和黑话金句（偷家/泳道/出考卷），老潘没采纳",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "",
+      "retired_at": "",
+      "retired_reason": ""
+    },
+    {
+      "id": "cand-010",
+      "label": "AI 整句替换老潘原句被退回，定稿保留原句只微调（'好一个误伤'→'好一个误伤哟'）",
+      "type": "文风",
+      "created_at": "2026-11-14T09:25:14.646Z",
+      "evidence": [
+        {
+          "pair": "pair-004",
+          "editor": "老潘",
+          "date": "2026-11-14",
+          "what": "AI 整句替换老潘原句被退回，定稿保留原句只微调（'好一个误伤'→'好一个误伤哟'）",
+          "draft_quote": "",
+          "final_quote": ""
+        }
+      ],
+      "promoted_at": "",
+      "promoted_to": "",
+      "core_check": "",
+      "retired_at": "",
+      "retired_reason": ""
+    }
+  ]
+}
